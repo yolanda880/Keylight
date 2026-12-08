@@ -1,0 +1,26 @@
+{
+  "kind": "legacy_real_recording_offline_probe",
+  "source_session": "20261124-124429-503364",
+  "chunk_ids": [
+    1,
+    2,
+    3
+  ],
+  "depth_crop_xywh": [
+    45,
+    112,
+    591,
+    42
+  ],
+  "frames": 180,
+  "frames_with_hand": 180,
+  "fingers_with_consistent_depth_observations": {
+    "thumb": 23,
+    "index": 126,
+    "middle": 28,
+    "ring": 41,
+    "little": 75
+  },
+  "empty_reference_supplied": false,
+  "scope": "Real archived full RGB and cropped depth; unsaved pixels are marked invalid. Counts are model outputs; finger identity, press labels, and true finger/key association were not independently annotated."
+}

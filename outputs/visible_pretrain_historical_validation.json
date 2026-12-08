@@ -1,0 +1,966 @@
+{
+  "status": "historical_validation_diagnostic_only",
+  "selected": null,
+  "model_sha256": "9f31c2d32449711587426fa1b0d1a11ef228c7fef3beed5cf73eb55799e2c2af",
+  "description": "Separate previous validation performance; central-key exercise. Outer keys with no presses can reveal false triggers only. Does not select the live detector or consume the full-width independent test.",
+  "recording": {
+    "session_id": "20261125-155641-504684",
+    "source_session_id": "20261125-155641-504684",
+    "environment": "not_reported",
+    "acquisition": "astra_pro_hardware",
+    "study_id": "20261125-155522-467524",
+    "assigned_split": "validation",
+    "frames": 1764,
+    "fps": 27.54577209310414,
+    "reference_note_ons": {
+      "D2": 0,
+      "E2": 0,
+      "F2": 0,
+      "G2": 0,
+      "A2": 0,
+      "B2": 0,
+      "C3": 0,
+      "D3": 0,
+      "E3": 0,
+      "F3": 0,
+      "G3": 0,
+      "A3": 0,
+      "B3": 0,
+      "C4": 4,
+      "D4": 10,
+      "E4": 3,
+      "F4": 9,
+      "G4": 10,
+      "A4": 0,
+      "B4": 0,
+      "C5": 0,
+      "D5": 0,
+      "E5": 0,
+      "F5": 0,
+      "G5": 0,
+      "A5": 0,
+      "B5": 0,
+      "C6": 0
+    }
+  },
+  "per_key": {
+    "A2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "A3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "A4": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "A5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "B2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "B3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "B4": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "B5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "C3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "C4": {
+      "KEY_DOWN": {
+        "matched": 4,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 108.86962500808295,
+          "signed_min": 95.92709998833016,
+          "signed_max": 116.22769999667071,
+          "absolute_p95": 116.17471999925328
+        },
+        "reference_count": 4,
+        "prediction_count": 4,
+        "precision_wilson_low": 0.5101091635454027,
+        "recall_wilson_low": 0.5101091635454027
+      },
+      "KEY_UP": {
+        "matched": 4,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 95.86112499528099,
+          "signed_min": 87.08349999506027,
+          "signed_max": 125.47599998652004,
+          "absolute_p95": 121.54217498900833
+        },
+        "reference_count": 4,
+        "prediction_count": 4,
+        "precision_wilson_low": 0.5101091635454027,
+        "recall_wilson_low": 0.5101091635454027
+      },
+      "pressed_key_status": "observed_goal_on_sample"
+    },
+    "C5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "C6": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "D2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "D3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "D4": {
+      "KEY_DOWN": {
+        "matched": 10,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 111.66039999807253,
+          "signed_min": 99.68064998975024,
+          "signed_max": 124.55715000396594,
+          "absolute_p95": 124.35393001505872
+        },
+        "reference_count": 10,
+        "prediction_count": 10,
+        "precision_wilson_low": 0.7224672001371106,
+        "recall_wilson_low": 0.7224672001371106
+      },
+      "KEY_UP": {
+        "matched": 10,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 102.26169998350088,
+          "signed_min": 72.52919999882579,
+          "signed_max": 137.34509999630973,
+          "absolute_p95": 136.90621500718407
+        },
+        "reference_count": 10,
+        "prediction_count": 10,
+        "precision_wilson_low": 0.7224672001371106,
+        "recall_wilson_low": 0.7224672001371106
+      },
+      "pressed_key_status": "observed_goal_on_sample"
+    },
+    "D5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "E2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "E3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "E4": {
+      "KEY_DOWN": {
+        "matched": 3,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 111.95600000792183,
+          "signed_min": 90.55205000913702,
+          "signed_max": 118.41149997781031,
+          "absolute_p95": 117.76594998082146
+        },
+        "reference_count": 3,
+        "prediction_count": 3,
+        "precision_wilson_low": 0.4385029682449545,
+        "recall_wilson_low": 0.4385029682449545
+      },
+      "KEY_UP": {
+        "matched": 3,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 130.9911499847658,
+          "signed_min": 117.91359999915585,
+          "signed_max": 133.24070000089705,
+          "absolute_p95": 133.01574499928392
+        },
+        "reference_count": 3,
+        "prediction_count": 3,
+        "precision_wilson_low": 0.4385029682449545,
+        "recall_wilson_low": 0.4385029682449545
+      },
+      "pressed_key_status": "observed_goal_on_sample"
+    },
+    "E5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "F2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "F3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "F4": {
+      "KEY_DOWN": {
+        "matched": 9,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 108.97464997833595,
+          "signed_min": 91.54479997232556,
+          "signed_max": 119.1660999902524,
+          "absolute_p95": 118.30181999830529
+        },
+        "reference_count": 9,
+        "prediction_count": 9,
+        "precision_wilson_low": 0.700854951580456,
+        "recall_wilson_low": 0.700854951580456
+      },
+      "KEY_UP": {
+        "matched": 9,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 97.57934999652207,
+          "signed_min": 80.16840001801029,
+          "signed_max": 122.32210001093335,
+          "absolute_p95": 117.21556000993587
+        },
+        "reference_count": 9,
+        "prediction_count": 9,
+        "precision_wilson_low": 0.700854951580456,
+        "recall_wilson_low": 0.700854951580456
+      },
+      "pressed_key_status": "observed_goal_on_sample"
+    },
+    "F5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "G2": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "G3": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    },
+    "G4": {
+      "KEY_DOWN": {
+        "matched": 10,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 100.4835249914322,
+          "signed_min": 81.00325000123121,
+          "signed_max": 128.75284999608994,
+          "absolute_p95": 126.3431449959171
+        },
+        "reference_count": 10,
+        "prediction_count": 10,
+        "precision_wilson_low": 0.7224672001371106,
+        "recall_wilson_low": 0.7224672001371106
+      },
+      "KEY_UP": {
+        "matched": 10,
+        "extra": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "latency_ms": {
+          "signed_median": 107.94099999475293,
+          "signed_min": 89.76504998281598,
+          "signed_max": 134.4474499928765,
+          "absolute_p95": 133.5541099877446
+        },
+        "reference_count": 10,
+        "prediction_count": 10,
+        "precision_wilson_low": 0.7224672001371106,
+        "recall_wilson_low": 0.7224672001371106
+      },
+      "pressed_key_status": "observed_goal_on_sample"
+    },
+    "G5": {
+      "KEY_DOWN": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "KEY_UP": {
+        "matched": 0,
+        "extra": 0,
+        "missed": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "latency_ms": null,
+        "reference_count": 0,
+        "prediction_count": 0,
+        "precision_wilson_low": null,
+        "recall_wilson_low": null
+      },
+      "pressed_key_status": "no_positive_reference"
+    }
+  },
+  "quiet_only_pitches": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C3",
+    "C5",
+    "C6",
+    "D2",
+    "D3",
+    "D5",
+    "E2",
+    "E3",
+    "E5",
+    "F2",
+    "F3",
+    "F5",
+    "G2",
+    "G3",
+    "G5"
+  ],
+  "extra_downs_on_quiet_only_pitches": 0,
+  "combined": {
+    "KEY_DOWN": {
+      "matched": 36,
+      "extra": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "latency_ms": {
+        "signed_median": 109.36760000186041,
+        "signed_min": 81.00325000123121,
+        "signed_max": 128.75284999608994,
+        "absolute_p95": 124.21845002245391
+      }
+    },
+    "KEY_UP": {
+      "matched": 36,
+      "extra": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "latency_ms": {
+        "signed_median": 105.501624988392,
+        "signed_min": 72.52919999882579,
+        "signed_max": 137.34509999630973,
+        "absolute_p95": 134.9280374997761
+      }
+    }
+  }
+}

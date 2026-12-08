@@ -1,0 +1,16 @@
+{
+  "session": "20261125-152327-887788",
+  "evidence": "Detector-blind review of archived RGB and a separate probe of original depth pixels. No MIDI output, predicted events, hand landmarks, score or action cues used.",
+  "coverage": {"performance_frames":847,"duration_s":44.96,"overview":"One RGB crop per second plus all native front-edge pixel strips and selected magnified frame sequences. Several fingers lie over the same five-key area through most of the first 40 s. The hand was absent in sampled views from 41 to 44 s. Projector and illuminance were not measured.","reference_scope":"Only exposed physical surfaces with an observable transition are reviewable; the full play has no independently labeled event count or finger-specific contacts."},
+  "corroborated_physical_white_key_motion": [
+    {"note":"W3","first_depressed_frame_s":25.14,"first_return_evidence_s":25.69,"evidence":"Light front lip at RGB x271–274 shifts from native row 211 to 212 and returns. Adjacent W4 remains at 211 while exposed. On the W3 left depth strip (x287:292,y222:246), robust rest-relative Z changes from 0 mm at 24.98 s to +8 mm at 25.47 s, then -1 mm at 25.86 s."},
+    {"note":"W3","first_depressed_frame_s":26.24,"first_return_evidence_s":26.89,"evidence":"The same bright lip at row 211 before 26.24 moves to 212 through 26.83, then returns to 211 before the hand hides it. The left depth strip shows 0 mm at 26.18, +9 mm at 26.40, +8 mm at 26.83, +2 mm at 26.89. The right strip is largely hidden."}
+  ],
+  "physical_depth_only_candidates": [
+    {"note":"W1","sampled_displaced_window_s":[31.09,31.90],"inner_left_and_right_midstate_mm":[11,10.2]},
+    {"note":"W1","sampled_displaced_window_s":[33.70,34.45],"inner_left_and_right_midstate_mm":[11,11]}
+  ],
+  "witness_notes":"W1 strip boxes are x330:334 and x342:346 in depth, y222:246. The two spatially separate front strips returned near 0–1 mm between the plateaus and afterwards. The outline in RGB is shadowed and the front edge partly hidden. For reported depth medians, compare the same pixels to a median of the 24 baseline frames and use measured differences in [-2,18] mm. The depth witness shares the sensor with any depth detector; it cannot supply independent accuracy labels.",
+  "timing_limits":"Seconds after first performance frame; sampled transitions refer to visible motion, not electrical contact time. No absolute pitch, finger attribution, false positives, recall or timing accuracy inferred.",
+  "review_material":"outputs/local/dark_pilot_review (one-second overview, RGB edge sheets and sampled raw strip series)"
+}

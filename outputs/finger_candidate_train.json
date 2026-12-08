@@ -1,0 +1,79 @@
+{
+  "session_id": "20261125-155529-675267",
+  "split": "train",
+  "attribution_sha256": "e1adad09dd8e3f41982e562ba6b0ae129258826a1f79d1d77e391d8a02e0ac0a",
+  "annotation_sha256": "a1e565e528d453ce4d4c3f455e6e06d2a38a763d46e431b064ab0c3e0804ea38",
+  "scope": "Positional finger attribution, conditional on a matched camera key down. Unknown manual fingers excluded. Replayed camera observations only; MIDI joins reviewed edges for evaluation.",
+  "manual_label_and_key_match": 3,
+  "comparison": {
+    "previous": {
+      "correct": 1,
+      "wrong": 0,
+      "unknown": 2
+    },
+    "candidate": {
+      "correct": 3,
+      "wrong": 0,
+      "unknown": 0
+    }
+  },
+  "all_logged_downs": 32,
+  "candidate_given": 29,
+  "previous_given": 19,
+  "cases": [
+    {
+      "note": "C4",
+      "midi_timestamp_s": 162633.4458819,
+      "manual": "Right thumb",
+      "camera_down_matched": true,
+      "previous": "Right thumb",
+      "candidate": "Right thumb",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "D4",
+      "midi_timestamp_s": 162634.0193643,
+      "manual": "Right index",
+      "camera_down_matched": true,
+      "previous": null,
+      "candidate": "Right index",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "E4",
+      "midi_timestamp_s": 162634.5906231,
+      "manual": "Right middle",
+      "camera_down_matched": true,
+      "previous": null,
+      "candidate": "Right middle",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "F4",
+      "midi_timestamp_s": 162660.1774812,
+      "manual": null,
+      "camera_down_matched": false,
+      "previous": null,
+      "candidate": null,
+      "reason": "No matching camera down"
+    },
+    {
+      "note": "G4",
+      "midi_timestamp_s": 162664.0601293,
+      "manual": null,
+      "camera_down_matched": true,
+      "previous": "Right little",
+      "candidate": "Right little",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "F4",
+      "midi_timestamp_s": 162664.0698344,
+      "manual": null,
+      "camera_down_matched": false,
+      "previous": null,
+      "candidate": null,
+      "reason": "No matching camera down"
+    }
+  ]
+}

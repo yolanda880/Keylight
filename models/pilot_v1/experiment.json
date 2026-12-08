@@ -1,0 +1,112 @@
+{
+  "format": "notefall_rf_v1",
+  "split": {
+    "train": [
+      {
+        "session_id": "20261125-152622-221403",
+        "source_session_id": "20261125-152622-221403",
+        "environment": "lights_off_user_confirmed",
+        "acquisition": "astra_pro_hardware",
+        "study_id": null,
+        "assigned_split": null,
+        "frames": 854,
+        "fps": 18.971109483400596,
+        "reference_note_ons": {
+          "C4": 2,
+          "D4": 0,
+          "E4": 6,
+          "F4": 0,
+          "G4": 0
+        }
+      }
+    ],
+    "validation": [],
+    "test": []
+  },
+  "ground_truth": "Audited host-timestamped MIDI reference only. Training excludes +/-50 ms around edges.",
+  "input": "Causal camera features only, shared across pitches. Each observed white key outputs its own probability.",
+  "timing": "Confirmation-frame host timestamp minus MIDI callback host timestamp; same-note, same-edge matching.",
+  "pipeline_source_sha256": {
+    "forest.py": "bd2295c4545887cfe7f0116f943ad923102eba191066f3797ac672a032a4e4b3",
+    "forest_data.py": "645551c01f2f7c42db50a25c6c2f3412a3b20238ecec9acf9937865c5b503761",
+    "fast_rules.py": "3f4567e44a5993a867b597d84a969cccc5bce04d765b7e11a6dd8218d6ebe162",
+    "rules.py": "906e859b3f616d2e8d51786cc03ad81109e8c993177a8f20ffb128a926db3abc"
+  },
+  "fsm": {
+    "version": "white_surface_consensus_v1",
+    "min_visible_fraction": 0.14,
+    "min_regions": 2,
+    "press_floor_mm": 3.5,
+    "press_noise_sigmas": 3.0,
+    "release_floor_mm": 1.5,
+    "release_noise_sigmas": 1.25,
+    "confirmation_frames": 2,
+    "max_confirmation_gap_s": 0.15,
+    "unknown_timeout_s": 0.35,
+    "event_tolerance_s": 0.15
+  },
+  "fast_rule_config": {
+    "version": "white_surface_transition_v1",
+    "min_visible_fraction": 0.14,
+    "min_regions": 2,
+    "press_floor_mm": 3.5,
+    "press_noise_sigmas": 3.0,
+    "release_floor_mm": 1.5,
+    "release_noise_sigmas": 1.25,
+    "confirmation_frames": 2,
+    "max_confirmation_gap_s": 0.15,
+    "unknown_timeout_s": 0.35,
+    "event_tolerance_s": 0.15,
+    "transition_min_patch_visibility": 0.5,
+    "transition_floor_mm": 2.0,
+    "transition_noise_sigmas": 2.5,
+    "transition_quiet_band_mm": 2.0
+  },
+  "fit": {
+    "A_finger": {
+      "status": "fitted",
+      "up": 1984,
+      "down": 21,
+      "skipped": {
+        "missing_observations": 2234,
+        "edge_guard_or_no_label": 31
+      },
+      "max_export_probability_error": 3.3306690738754696e-16,
+      "file_sha256": "c7308be8d23cbf84c4d9720cb2fe7125ebcd40585d9775a907784861b9fa4a9f"
+    },
+    "B_surface": {
+      "status": "fitted",
+      "up": 4082,
+      "down": 157,
+      "skipped": {
+        "edge_guard_or_no_label": 31
+      },
+      "max_export_probability_error": 0.0,
+      "file_sha256": "623948c3c40bf8d04d8229e6f64a41d70e59465b6264df382d1197f9ae21ab38"
+    },
+    "C_fusion": {
+      "status": "fitted",
+      "up": 4082,
+      "down": 157,
+      "skipped": {
+        "edge_guard_or_no_label": 31
+      },
+      "max_export_probability_error": 0.0,
+      "file_sha256": "e24ac9dd443ff54138bda2122c9dd86fa8a22d9c0f1d00f86d10a25bc5567848"
+    },
+    "D_reliability": {
+      "status": "fitted",
+      "up": 4082,
+      "down": 157,
+      "skipped": {
+        "edge_guard_or_no_label": 31
+      },
+      "max_export_probability_error": 1.1102230246251565e-16,
+      "file_sha256": "50b0de8daa386ebc5751b82e4a6beefa9f7010a5538a5f296656741e1a501083"
+    }
+  },
+  "validation": null,
+  "selected": null,
+  "independent_test": null,
+  "status": "training_only_no_holdout"
+}

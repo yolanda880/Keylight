@@ -1,0 +1,4 @@
+{
+  "mode": "neighbor_forest",
+  "forest_model": "models/visible_neighbor_v1/neighbor_surface.json"
+}

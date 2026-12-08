@@ -1,0 +1,43 @@
+{
+  "session_id": "20261125-171522-809464",
+  "split": "validation",
+  "live_detector": "fast_rule",
+  "tolerance_s": 0.15,
+  "groups": {
+    "one_white_key_mapped": {
+      "matched": 30,
+      "extra": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "multiple_white_keys_mapped": {
+      "matched": 26,
+      "extra": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "no_white_key_mapped": {
+      "matched": 0,
+      "extra": 1,
+      "missed": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "no_hand_tracked": {
+      "matched": 1,
+      "extra": 0,
+      "missed": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "observed_frames": {
+    "no_hand_tracked": 193,
+    "no_white_key_mapped": 55,
+    "multiple_white_keys_mapped": 845,
+    "one_white_key_mapped": 564
+  },
+  "scope": "Same-note Python emission versus physical MIDI. Groups use fingertips located over distinct white outlines in the nearest RGB observation within 80 ms. This describes visible positioning; finger contact force and individual acting digit were not independently labelled."
+}

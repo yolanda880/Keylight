@@ -1,0 +1,282 @@
+{
+  "rule_version": "white_surface_consensus_v1",
+  "config": {
+    "version": "white_surface_consensus_v1",
+    "min_visible_fraction": 0.14,
+    "min_regions": 2,
+    "press_floor_mm": 3.5,
+    "press_noise_sigmas": 3.0,
+    "release_floor_mm": 1.5,
+    "release_noise_sigmas": 1.25,
+    "confirmation_frames": 2,
+    "max_confirmation_gap_s": 0.15,
+    "unknown_timeout_s": 0.35,
+    "event_tolerance_s": 0.15
+  },
+  "config_sha256": "4a8e750e0b33acb376cfe7ff4c60731e205c26a310b4a28fb19e5090a1e828c7",
+  "algorithm_sha256": "906e859b3f616d2e8d51786cc03ad81109e8c993177a8f20ffb128a926db3abc",
+  "session_id": "20261125-152622-221403",
+  "source": "astra_pro_hardware",
+  "interpretation": "Single-site replay of recorded features. Thresholds frozen before first scored replay. No independent performance claim.",
+  "input": "Visible per-region key depth, noise and coverage only. White keys only.",
+  "frames": 854,
+  "first_s": 160875.1708359,
+  "last_s": 160920.13394155,
+  "capture_fps": 18.971109483400596,
+  "rule_cpu_ms_per_frame": 0.03722014059138155,
+  "unknown_frame_counts": {
+    "C4": 0,
+    "D4": 0,
+    "E4": 0,
+    "F4": 0,
+    "G4": 0
+  },
+  "event_clock": "Host frame timestamps at confirmation. MIDI reference uses host callback time.",
+  "events": [
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160889.5304917,
+      "confidence": 0.39971751412429385,
+      "first_evidence_s": 160889.4776785
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160890.13287065,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160890.07950915
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160890.7800892,
+      "confidence": 0.3587570621468927,
+      "first_evidence_s": 160890.72569395
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160891.37259425,
+      "confidence": 0.3728813559322034,
+      "first_evidence_s": 160891.31867225
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160891.96933385,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160891.90960045
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160892.68162875,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160892.6281772
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160899.29760535,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160899.24394975
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160903.7031545,
+      "confidence": 0.5028248587570622,
+      "first_evidence_s": 160903.64962975
+    },
+    {
+      "key_id": "C4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160906.2375927,
+      "confidence": 0.8850574712643678,
+      "first_evidence_s": 160906.17432315
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160906.2375927,
+      "confidence": 0.3587570621468927,
+      "first_evidence_s": 160906.17432315
+    },
+    {
+      "key_id": "C4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160906.9250094,
+      "confidence": 0.6728927203065135,
+      "first_evidence_s": 160906.872685
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160906.9250094,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160906.872685
+    },
+    {
+      "key_id": "C4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160907.9628668,
+      "confidence": 0.8994252873563219,
+      "first_evidence_s": 160907.89993775
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_DOWN",
+      "timestamp_s": 160907.9628668,
+      "confidence": 0.3559322033898305,
+      "first_evidence_s": 160907.89993775
+    },
+    {
+      "key_id": "E4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160908.83345335,
+      "confidence": 0.3615819209039548,
+      "first_evidence_s": 160908.77030435
+    },
+    {
+      "key_id": "C4",
+      "event_type": "KEY_UP",
+      "timestamp_s": 160908.88731995,
+      "confidence": 0.8362068965517241,
+      "first_evidence_s": 160908.83345335
+    }
+  ],
+  "score": {
+    "KEY_DOWN": {
+      "matched": 2,
+      "extra": 6,
+      "missed": 6,
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "latency_ms": {
+        "signed_median": 123.63779998850077,
+        "signed_min": 117.98549999366514,
+        "signed_max": 129.2900999833364,
+        "absolute_p95": 128.72486998385284
+      },
+      "per_key": {
+        "C4": {
+          "matched": 1,
+          "offsets_ms": [
+            117.98549999366514
+          ],
+          "missed_timestamps_s": [
+            160907.8127486
+          ],
+          "extra_timestamps_s": [
+            160907.9628668
+          ]
+        },
+        "D4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        },
+        "E4": {
+          "matched": 1,
+          "offsets_ms": [
+            129.2900999833364
+          ],
+          "missed_timestamps_s": [
+            160889.3546317,
+            160890.5876335,
+            160891.8102256,
+            160899.1338422,
+            160907.803671
+          ],
+          "extra_timestamps_s": [
+            160889.5304917,
+            160890.7800892,
+            160891.96933385,
+            160899.29760535,
+            160907.9628668
+          ]
+        },
+        "F4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        },
+        "G4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        }
+      }
+    },
+    "KEY_UP": {
+      "matched": 4,
+      "extra": 4,
+      "missed": 4,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "latency_ms": {
+        "signed_median": 130.05234999582171,
+        "signed_min": 118.74015000648797,
+        "signed_max": 145.38480000919662,
+        "absolute_p95": 143.83470750617562
+      },
+      "per_key": {
+        "C4": {
+          "matched": 1,
+          "offsets_ms": [
+            145.38480000919662
+          ],
+          "missed_timestamps_s": [
+            160908.7131554
+          ],
+          "extra_timestamps_s": [
+            160908.88731995
+          ]
+        },
+        "D4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        },
+        "E4": {
+          "matched": 3,
+          "offsets_ms": [
+            118.74015000648797,
+            135.0508499890566,
+            125.05385000258684
+          ],
+          "missed_timestamps_s": [
+            160891.2059776,
+            160903.5409044,
+            160906.7661354
+          ],
+          "extra_timestamps_s": [
+            160891.37259425,
+            160903.7031545,
+            160906.9250094
+          ]
+        },
+        "F4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        },
+        "G4": {
+          "matched": 0,
+          "offsets_ms": [],
+          "missed_timestamps_s": [],
+          "extra_timestamps_s": []
+        }
+      }
+    }
+  },
+  "excluded_reference_edges_outside_white_keys": 0
+}

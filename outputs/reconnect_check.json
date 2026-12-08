@@ -1,0 +1,432 @@
+{
+  "source_settings_sha256": "4efc2f15a5904600328366731f7326ac1a6f420fe2b23a2e05a7ec8461906478",
+  "source_settings_format": 1,
+  "source_saved_pixel_offsets": {
+    "1": {
+      "top": 7.0,
+      "bottom": 14.874119567871093
+    },
+    "2": {
+      "top": 7.0,
+      "bottom": 14.871533203124999
+    },
+    "3": {
+      "top": 7.0,
+      "bottom": 14.869152832031249
+    },
+    "4": {
+      "top": 7.0,
+      "bottom": 14.874504089355469
+    },
+    "5": {
+      "top": 7.0,
+      "bottom": 14.87182159423828
+    }
+  },
+  "all_bottom_offsets_at_old_limit": true,
+  "method": "Read-only replay of independent baseline captures. Use actual v1 achieved/normalized offset ratio for each original white contour length. Express corrected upper/lower edges in physical key-plane coordinates. Refit fresh physical keyboard boundaries and recompute each editable pixel offset. Y values below are native RGB. Deviation measures geometric reproduction, not hand/keypress accuracy.",
+  "real_captures": {
+    "20261125-152202-685089": {
+      "median_of_24_registered_frames": {
+        "compatible": true,
+        "observed_front_back_y_px": [
+          210.6,
+          337.0
+        ],
+        "lanes": {
+          "1": {
+            "applied_native_px": {
+              "top": -1.0643,
+              "bottom": 13.3392
+            },
+            "restored_edge_y_px": {
+              "top": 212.2657,
+              "bottom": 335.2497
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "2": {
+            "applied_native_px": {
+              "top": -1.0668,
+              "bottom": 13.3568
+            },
+            "restored_edge_y_px": {
+              "top": 211.9704,
+              "bottom": 335.2245
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "3": {
+            "applied_native_px": {
+              "top": -1.0694,
+              "bottom": 13.3762
+            },
+            "restored_edge_y_px": {
+              "top": 211.6736,
+              "bottom": 335.2009
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "4": {
+            "applied_native_px": {
+              "top": -1.0719,
+              "bottom": 13.4365
+            },
+            "restored_edge_y_px": {
+              "top": 211.3754,
+              "bottom": 335.2404
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": -0.0,
+              "bottom": 0.0
+            }
+          },
+          "5": {
+            "applied_native_px": {
+              "top": -1.0745,
+              "bottom": 13.4532
+            },
+            "restored_edge_y_px": {
+              "top": 211.0759,
+              "bottom": 335.2143
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": -0.0,
+              "bottom": -0.0
+            }
+          }
+        }
+      },
+      "individual_baseline_frames": {
+        "0": {
+          "match": true,
+          "lane1_edges": {
+            "top": 212.2657,
+            "bottom": 335.2497
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "6": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.4713,
+            "bottom": 335.2381
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "12": {
+          "match": true,
+          "lane1_edges": {
+            "top": 212.0674,
+            "bottom": 335.2469
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "18": {
+          "match": true,
+          "lane1_edges": {
+            "top": 212.2657,
+            "bottom": 335.2497
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "23": {
+          "match": true,
+          "lane1_edges": {
+            "top": 212.0674,
+            "bottom": 335.2469
+          },
+          "max_pose_local_deviation_px": 0.0
+        }
+      }
+    },
+    "20261125-152327-887788": {
+      "median_of_24_registered_frames": {
+        "compatible": true,
+        "observed_front_back_y_px": [
+          210.2,
+          336.2
+        ],
+        "lanes": {
+          "1": {
+            "applied_native_px": {
+              "top": -1.0643,
+              "bottom": 13.3431
+            },
+            "restored_edge_y_px": {
+              "top": 211.4645,
+              "bottom": 334.4492
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "2": {
+            "applied_native_px": {
+              "top": -1.0652,
+              "bottom": 13.3356
+            },
+            "restored_edge_y_px": {
+              "top": 211.3656,
+              "bottom": 334.4274
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "3": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.3295
+            },
+            "restored_edge_y_px": {
+              "top": 211.2665,
+              "bottom": 334.4071
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "4": {
+            "applied_native_px": {
+              "top": -1.0669,
+              "bottom": 13.3775
+            },
+            "restored_edge_y_px": {
+              "top": 211.1673,
+              "bottom": 334.4481
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": -0.0
+            }
+          },
+          "5": {
+            "applied_native_px": {
+              "top": -1.0677,
+              "bottom": 13.3691
+            },
+            "restored_edge_y_px": {
+              "top": 211.0679,
+              "bottom": 334.4255
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          }
+        }
+      },
+      "individual_baseline_frames": {
+        "0": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.6719,
+            "bottom": 334.1594
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "6": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.0728,
+            "bottom": 335.0695
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "12": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.066,
+            "bottom": 334.2462
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "18": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.4631,
+            "bottom": 334.2164
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "23": {
+          "match": true,
+          "lane1_edges": {
+            "top": 211.0728,
+            "bottom": 335.0695
+          },
+          "max_pose_local_deviation_px": 0.0
+        }
+      }
+    },
+    "20261125-152622-221403": {
+      "median_of_24_registered_frames": {
+        "compatible": true,
+        "observed_front_back_y_px": [
+          197.0,
+          323.0
+        ],
+        "lanes": {
+          "1": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.3661
+            },
+            "restored_edge_y_px": {
+              "top": 198.066,
+              "bottom": 321.2462
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "2": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.346
+            },
+            "restored_edge_y_px": {
+              "top": 198.066,
+              "bottom": 321.226
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "3": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.3274
+            },
+            "restored_edge_y_px": {
+              "top": 198.066,
+              "bottom": 321.2074
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "4": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.3692
+            },
+            "restored_edge_y_px": {
+              "top": 198.066,
+              "bottom": 321.2492
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          },
+          "5": {
+            "applied_native_px": {
+              "top": -1.066,
+              "bottom": 13.3482
+            },
+            "restored_edge_y_px": {
+              "top": 198.066,
+              "bottom": 321.2282
+            },
+            "deviation_from_saved_pose_local_edges_px": {
+              "top": 0.0,
+              "bottom": 0.0
+            }
+          }
+        }
+      },
+      "individual_baseline_frames": {
+        "0": {
+          "match": true,
+          "lane1_edges": {
+            "top": 198.0559,
+            "bottom": 321.1616
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "6": {
+          "match": true,
+          "lane1_edges": {
+            "top": 198.066,
+            "bottom": 321.2462
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "12": {
+          "match": true,
+          "lane1_edges": {
+            "top": 198.066,
+            "bottom": 321.2462
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "18": {
+          "match": true,
+          "lane1_edges": {
+            "top": 198.066,
+            "bottom": 321.2462
+          },
+          "max_pose_local_deviation_px": 0.0
+        },
+        "23": {
+          "match": true,
+          "lane1_edges": {
+            "top": 198.2456,
+            "bottom": 321.437
+          },
+          "max_pose_local_deviation_px": 0.0
+        }
+      }
+    }
+  },
+  "synthetic_pose_regression": {
+    "rotation_6deg": {
+      "calibrated": true,
+      "saved_edits_reused": false,
+      "pitch_inheritable": false
+    },
+    "shift_27x_35y": {
+      "calibrated": true,
+      "saved_edits_reused": false,
+      "pitch_inheritable": false
+    },
+    "another_lane_horizontal": {
+      "calibrated": true,
+      "saved_edits_reused": false,
+      "pitch_inheritable": false
+    }
+  },
+  "repeated_v2_save_restore": {
+    "20261125-152202-685089": {
+      "settings_match": true,
+      "same_measured_group": true
+    },
+    "20261125-152327-887788": {
+      "settings_match": true,
+      "same_measured_group": true
+    },
+    "20261125-152622-221403": {
+      "settings_match": true,
+      "same_measured_group": true
+    }
+  },
+  "settings_bytes_unchanged": true,
+  "scope": "Reuses the manually corrected bounds on the same measured five-key group and small actual pose changes, including this session's observed ~13 px vertical shift. Physical unplug/replug, another keyboard, projector, broad repositioning and pitch equivalence on an arbitrary keyboard were not tested."
+}

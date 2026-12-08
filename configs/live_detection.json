@@ -1,0 +1,4 @@
+{
+  "mode": "fast_rule",
+  "forest_model": "models/study_v1/D_reliability.json"
+}

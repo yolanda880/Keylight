@@ -1,0 +1,169 @@
+{
+  "session_id": "20261125-155752-424985",
+  "split": "held_out_test",
+  "scope": "Original log of the default detector, no reruns and no alternative finger method evaluated.",
+  "sampling": "Ten MIDI-selected downs: first non-coincident onset of each of the five pitches, the first rapid consecutive same-note pair after release (<=650 ms), the first hold >=1 second, and both notes of the first overlapping pair with onsets <=100 ms and overlap >=80 ms. Events deduplicated. One performer and one take; three D4 examples.",
+  "reference_procedure": "Selected using original MIDI host-monotonic pitch/onset/offset only. Reviewed original unmirrored RGB near onset and release with a separate lane-center marker; fixed gamma only for visibility. No tracker, predicted key, finger probabilities, depth signal, or live events viewed before freezing. Identifiable means a visually traceable, distinct acting digit. A finger simply resting over a key is insufficient. MIDI identifies key/time, never the finger. No subject fingering sheet or force/side camera available.",
+  "blind_reference_sha256": "1d11e73252ddfcf1ee339ca62c235839dbbec8c6d3c6a643ed4f4b295b3e4ae2",
+  "match_policy": "Same-pitch down events, +/-150 ms. Matched across all MIDI downs of the take one-to-one before reading the selected outcomes. Counts separate no matched press, model abstention and unreadable RGB.",
+  "source_log": "sessions/20261125-155752-424985/live_events.jsonl",
+  "summary": {
+    "reviewed": 10,
+    "manual_identifiable": 5,
+    "manual_unknown": 5,
+    "matched_key_down": 10,
+    "no_matching_key_down": 0,
+    "live_named": 8,
+    "live_abstained_on_matched_press": 2,
+    "identifiable_live_correct": 5,
+    "identifiable_live_wrong": 0,
+    "identifiable_live_abstained": 0,
+    "identifiable_no_matching_key_down": 0,
+    "manual_unknown_live_named": 3,
+    "manual_unknown_live_abstained": 2,
+    "manual_unknown_no_matching_key_down": 0
+  },
+  "cases": [
+    {
+      "index": 0,
+      "note": "D4",
+      "midi_timestamp_s": 162774.4604242,
+      "selected_for": [
+        "First isolated contact for this pitch"
+      ],
+      "manual_rgb_candidate": "Right index",
+      "rationale": "The second digit from the thumb can be followed to D throughout the flexion and the changeover to E. The short thumb and central fingertip remain on different lanes.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162774.555974,
+      "live_finger_candidate": "Right index",
+      "outcome": "identifiable_live_correct"
+    },
+    {
+      "index": 1,
+      "note": "E4",
+      "midi_timestamp_s": 162775.0220497,
+      "selected_for": [
+        "First isolated contact for this pitch"
+      ],
+      "manual_rgb_candidate": "Right middle",
+      "rationale": "The central digit straightens on E at the D-to-E transition. The index is separately visible on D and the ring tip on the other side of E.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162775.103067,
+      "live_finger_candidate": "Right middle",
+      "outcome": "identifiable_live_correct"
+    },
+    {
+      "index": 2,
+      "note": "C4",
+      "midi_timestamp_s": 162775.6333988,
+      "selected_for": [
+        "First isolated contact for this pitch"
+      ],
+      "manual_rgb_candidate": "Right thumb",
+      "rationale": "The short outer digit on the screen-right side of the right hand reaches C. The index stays visibly separated toward D as the hand rolls onto and then away from C.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162775.7102792,
+      "live_finger_candidate": "Right thumb",
+      "outcome": "identifiable_live_correct"
+    },
+    {
+      "index": 3,
+      "note": "G4",
+      "midi_timestamp_s": 162776.5828321,
+      "selected_for": [
+        "First isolated contact for this pitch"
+      ],
+      "manual_rgb_candidate": null,
+      "rationale": "The little finger lies over G as the palm rolls toward it. Its small movement follows the palm and the neighbouring ring finger approaches the lane edge. An independent depressing digit is unclear.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162776.68257585,
+      "live_finger_candidate": "Right little",
+      "outcome": "manual_unknown_live_named"
+    },
+    {
+      "index": 4,
+      "note": "F4",
+      "midi_timestamp_s": 162777.1922999,
+      "selected_for": [
+        "First isolated contact for this pitch"
+      ],
+      "manual_rgb_candidate": null,
+      "rationale": "Ring and middle pads crowd the F lane during the G-to-F changeover. Their partially overlapping outlines move together near onset.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162777.2677472,
+      "live_finger_candidate": null,
+      "outcome": "manual_unknown_live_abstained"
+    },
+    {
+      "index": 10,
+      "note": "D4",
+      "midi_timestamp_s": 162786.9267876,
+      "selected_for": [
+        "First quick consecutive repeat pair (<=650 ms)"
+      ],
+      "manual_rgb_candidate": "Right index",
+      "rationale": "The index stays visually distinct between the short thumb and the middle finger. Its tip extends into D, relaxes back and separates from the next stroke. The other pads stay outside the D lane.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162787.021874,
+      "live_finger_candidate": "Right index",
+      "outcome": "identifiable_live_correct"
+    },
+    {
+      "index": 11,
+      "note": "D4",
+      "midi_timestamp_s": 162787.4330918,
+      "selected_for": [
+        "First quick consecutive repeat pair (<=650 ms)"
+      ],
+      "manual_rgb_candidate": "Right index",
+      "rationale": "After the release between repeated D notes, the shortened index tip extends back along D. The middle tip and thumb remain separately traceable in neighbouring lanes.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162787.5111118,
+      "live_finger_candidate": "Right index",
+      "outcome": "identifiable_live_correct"
+    },
+    {
+      "index": 24,
+      "note": "F4",
+      "midi_timestamp_s": 162799.4937897,
+      "selected_for": [
+        "First hold of one second or more"
+      ],
+      "manual_rgb_candidate": null,
+      "rationale": "The ring pad is near the F center for this hold, but several pads are already resting. The little finger curls at onset and the entire hand lifts together after release. The visible change does not isolate the force-bearing finger.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162799.5714198,
+      "live_finger_candidate": null,
+      "outcome": "manual_unknown_live_abstained"
+    },
+    {
+      "index": 25,
+      "note": "G4",
+      "midi_timestamp_s": 162805.6675473,
+      "selected_for": [
+        "First simultaneous pair (<=100 ms, overlapped >=80 ms)"
+      ],
+      "manual_rgb_candidate": null,
+      "rationale": "The little finger is spatially consistent with G during this chord. It remains curled over the area before and after the strike with only a small lateral shift. Its depression cannot be distinguished from the shift of the whole hand.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162805.7421075,
+      "live_finger_candidate": "Right little",
+      "outcome": "manual_unknown_live_named"
+    },
+    {
+      "index": 26,
+      "note": "E4",
+      "midi_timestamp_s": 162805.6773761,
+      "selected_for": [
+        "First simultaneous pair (<=100 ms, overlapped >=80 ms)"
+      ],
+      "manual_rgb_candidate": null,
+      "rationale": "The central fingers converge around the E lane during the chord. The index and middle tips are close to the same edge with similar motion; the contacting digit cannot be established.",
+      "matched_key_down": true,
+      "camera_event_timestamp_s": 162805.7421075,
+      "live_finger_candidate": "Right middle",
+      "outcome": "manual_unknown_live_named"
+    }
+  ],
+  "limits": "Manual labels are independent visual judgements tied to an actual key edge. There is no independently instrumented finger identity. Unreadable contacts cannot verify model predictions even when a candidate is named. This small pitch/gesture-selected subset does not estimate general finger accuracy."
+}

@@ -1,0 +1,131 @@
+{
+  "session": "20261125-155529-675267",
+  "scope": "Training archive only. Sensor was not opened. Before/after timing excludes raw image decoding, display, and recording.",
+  "original_file_sha256": "a6b18d60d9a62e0bd8ac199266add382e395522679bddb39d58bb1d6255dab21",
+  "optimized_file_sha256": "71bb7c61e93c3bfd79f13b6945ae90ef16e6457fd6f6476301062d38c21d6e2d",
+  "algorithm": "Same sampled pixels, 3x3 occlusion margin and MAD. Precompute crop with one-pixel halo; interpolate linear quartiles on sorted mm measurements and calculate each noise median once.",
+  "separate_observation_replays": {
+    "before": {
+      "session_id": "20261125-155529-675267",
+      "source": "training archive recomputed RGB-D, raw decode excluded",
+      "frames": 240,
+      "has_hand": 238,
+      "tasks": {
+        "rest": 194,
+        "scale": 46
+      },
+      "stats": {
+        "hand_geometry": {
+          "mean_ms": 1.618,
+          "median_ms": 1.489,
+          "p95_ms": 3.068
+        },
+        "inference_color_and_landmarks": {
+          "mean_ms": 21.193,
+          "median_ms": 20.659,
+          "p95_ms": 25.772
+        },
+        "surface": {
+          "mean_ms": 4.265,
+          "median_ms": 3.921,
+          "p95_ms": 6.701
+        },
+        "association": {
+          "mean_ms": 0.189,
+          "median_ms": 0.172,
+          "p95_ms": 0.425
+        },
+        "rule": {
+          "mean_ms": 0.083,
+          "median_ms": 0.077,
+          "p95_ms": 0.136
+        },
+        "total": {
+          "mean_ms": 27.347,
+          "median_ms": 26.544,
+          "p95_ms": 33.469
+        }
+      },
+      "excluded_warmup": 5
+    },
+    "after": {
+      "session_id": "20261125-155529-675267",
+      "source": "training archive recomputed RGB-D, raw decode excluded",
+      "frames": 240,
+      "has_hand": 238,
+      "tasks": {
+        "rest": 194,
+        "scale": 46
+      },
+      "stats": {
+        "hand_geometry": {
+          "mean_ms": 1.465,
+          "median_ms": 1.45,
+          "p95_ms": 2.229
+        },
+        "inference_color_and_landmarks": {
+          "mean_ms": 20.568,
+          "median_ms": 20.327,
+          "p95_ms": 22.352
+        },
+        "surface": {
+          "mean_ms": 0.684,
+          "median_ms": 0.649,
+          "p95_ms": 0.914
+        },
+        "association": {
+          "mean_ms": 0.162,
+          "median_ms": 0.165,
+          "p95_ms": 0.232
+        },
+        "rule": {
+          "mean_ms": 0.083,
+          "median_ms": 0.077,
+          "p95_ms": 0.109
+        },
+        "total": {
+          "mean_ms": 22.962,
+          "median_ms": 22.717,
+          "p95_ms": 24.962
+        }
+      },
+      "excluded_warmup": 5
+    }
+  },
+  "same_frame_alternating_surface_replay": {
+    "session_id": "20261125-155529-675267",
+    "source_split": "train",
+    "frames": 1761,
+    "same_frame": 1761,
+    "matching_stored": 1761,
+    "phase_frames": {
+      "rest": 194,
+      "scale": 331,
+      "focus": 273,
+      "repeat": 218,
+      "hold": 191,
+      "chord": 275,
+      "touch": 171,
+      "clear": 108
+    },
+    "missing_values": 56425,
+    "values": 352200,
+    "old_events": 64,
+    "same_events": true,
+    "surface_timing": [
+      {
+        "mean": 3.634,
+        "median": 3.546,
+        "p95": 4.416
+      },
+      {
+        "mean": 0.663,
+        "median": 0.638,
+        "p95": 0.896
+      }
+    ],
+    "diff_archive": {}
+  },
+  "verification_command": "python -m mlpiano.profile_observation sessions/20261125-155529-675267 --output outputs/local/profile_verify.json",
+  "interpretation": "The alternating measurement estimates surface-only cost on identical samples. MediaPipe times vary between independent runs. Event-time parity is measured at frame timestamps, and this replay does not measure new hardware dispatch latency."
+}

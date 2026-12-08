@@ -1,0 +1,195 @@
+{
+  "evidence": "Offline reprocessing of original empty frames from three real Astra Pro sessions, same white group. End positions in unmirrored RGB camera pixels. The labelled session physically appears higher in RGB than the earlier two sessions; a relative translation must be handled by the saved adjustment loader.",
+  "comparison": {
+    "20261125-152202-685089": {
+      "first_24_baseline_frames": true,
+      "stored_setup_corners_v1": [
+        [
+          332.0,
+          218.9949951171875
+        ],
+        [
+          225.0,
+          218.9949951171875
+        ],
+        [
+          225.0,
+          330.92498779296875
+        ],
+        [
+          332.0,
+          330.92498779296875
+        ]
+      ],
+      "old_method_replay": {
+        "accepted": 23,
+        "front_y": {
+          "min": 217.59396362304688,
+          "median": 218.9949951171875,
+          "max": 219.19000244140625
+        },
+        "back_y": {
+          "min": 316.29998779296875,
+          "median": 331.8999938964844,
+          "max": 333.8500061035156
+        },
+        "length_y": {
+          "min": 98.27998352050781,
+          "median": 112.83999633789062,
+          "max": 115.44210815429688
+        },
+        "corner_max_y_span_px": 17.550018310546875
+      },
+      "observed_edges_replay": {
+        "accepted": 23,
+        "front_y": {
+          "min": 210.1999969482422,
+          "median": 210.4000015258789,
+          "max": 210.5999984741211
+        },
+        "back_y": {
+          "min": 336.6071319580078,
+          "median": 337.0,
+          "max": 337.0
+        },
+        "length_y": {
+          "min": 126.2601547241211,
+          "median": 126.5999984741211,
+          "max": 126.80000305175781
+        },
+        "corner_max_y_span_px": 1.172698974609375
+      },
+      "new_rejections": [
+        [
+          13,
+          "Held-out black-key tips disagree with vertical registration"
+        ]
+      ]
+    },
+    "20261125-152327-887788": {
+      "first_24_baseline_frames": true,
+      "stored_setup_corners_v1": [
+        [
+          332.0,
+          218.05999755859375
+        ],
+        [
+          225.0,
+          218.05999755859375
+        ],
+        [
+          225.0,
+          330.8999938964844
+        ],
+        [
+          332.0,
+          330.8999938964844
+        ]
+      ],
+      "old_method_replay": {
+        "accepted": 23,
+        "front_y": {
+          "min": 218.125,
+          "median": 218.86500549316406,
+          "max": 219.125
+        },
+        "back_y": {
+          "min": 318.25,
+          "median": 330.92498779296875,
+          "max": 333.82501220703125
+        },
+        "length_y": {
+          "min": 100.10000610351562,
+          "median": 111.92999267578125,
+          "max": 115.57000732421875
+        },
+        "corner_max_y_span_px": 15.57501220703125
+      },
+      "observed_edges_replay": {
+        "accepted": 23,
+        "front_y": {
+          "min": 210.0,
+          "median": 210.0,
+          "max": 210.5037841796875
+        },
+        "back_y": {
+          "min": 336.0,
+          "median": 336.40000915527344,
+          "max": 336.8000030517578
+        },
+        "length_y": {
+          "min": 125.93853759765625,
+          "median": 126.39999389648438,
+          "max": 126.60279846191406
+        },
+        "corner_max_y_span_px": 1.527587890625
+      },
+      "new_rejections": [
+        [
+          3,
+          "Held-out black-key tips disagree with vertical registration"
+        ]
+      ]
+    },
+    "20261125-152622-221403": {
+      "first_24_baseline_frames": true,
+      "stored_setup_corners_v1": [
+        [
+          333.0163269042969,
+          204.90086364746094
+        ],
+        [
+          226.00311279296875,
+          204.40771484375
+        ],
+        [
+          225.4960479736328,
+          314.4356994628906
+        ],
+        [
+          332.5092468261719,
+          314.9288330078125
+        ]
+      ],
+      "old_method_replay": {
+        "accepted": 24,
+        "front_y": {
+          "min": 202.38499450683594,
+          "median": 204.41000366210938,
+          "max": 205.0115966796875
+        },
+        "back_y": {
+          "min": 303.27520751953125,
+          "median": 315.1614990234375,
+          "max": 319.7749938964844
+        },
+        "length_y": {
+          "min": 99.18386840820312,
+          "median": 110.51892852783203,
+          "max": 117.38999938964844
+        },
+        "corner_max_y_span_px": 16.740753173828125
+      },
+      "observed_edges_replay": {
+        "accepted": 24,
+        "front_y": {
+          "min": 196.7554702758789,
+          "median": 197.0,
+          "max": 197.0729217529297
+        },
+        "back_y": {
+          "min": 322.6669158935547,
+          "median": 322.9992141723633,
+          "max": 323.00225830078125
+        },
+        "length_y": {
+          "min": 125.88359069824219,
+          "median": 125.99664306640625,
+          "max": 126.01995086669922
+        },
+        "corner_max_y_span_px": 0.610321044921875
+      },
+      "new_rejections": []
+    }
+  }
+}

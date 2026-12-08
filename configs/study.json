@@ -1,0 +1,32 @@
+{
+  "train": [
+    ["rest", 7, "Rest five fingers on C, D, E, F, G. Keep every key up."],
+    ["scale", 12, "Keep the other fingers resting. Play C D E F G, then repeat."],
+    ["focus", 10, "Play D F G, in order, three times. Let each key return."],
+    ["repeat", 8, "Tap F three times quickly. Tap D three times quickly."],
+    ["hold", 7, "Press G, hold for two seconds, release. Repeat once."],
+    ["chord", 10, "Press D and F together twice, then C and G together twice."],
+    ["touch", 6, "Lightly brush and rest on the keys. Keep them all up."],
+    ["clear", 4, "Release all keys, then lift your hand."]
+  ],
+  "validation": [
+    ["rest", 7, "Rest five fingers on C, D, E, F, G. Keep every key up."],
+    ["scale", 12, "Play G F E D C, then repeat. Leave the other fingers resting."],
+    ["focus", 10, "Play F G D, in order, three times."],
+    ["hold", 7, "Press F, hold for two seconds, release. Repeat once."],
+    ["repeat", 8, "Tap G three times quickly. Tap D three times quickly."],
+    ["chord", 10, "Press C and F together twice, then D and G together twice."],
+    ["touch", 6, "Touch and slide the resting fingers slightly. Keep every key up."],
+    ["clear", 4, "Release all keys, then lift your hand."]
+  ],
+  "test": [
+    ["rest", 7, "Rest five fingers on C, D, E, F, G. Keep every key up."],
+    ["scale", 12, "Play D E C G F, then repeat. Leave the other fingers resting."],
+    ["repeat", 8, "Tap D three times quickly. Tap F three times quickly."],
+    ["focus", 10, "Play G D F, in order, three times."],
+    ["chord", 10, "Press E and G together twice, then D and F together twice."],
+    ["hold", 7, "Press D, hold for two seconds, release. Repeat once."],
+    ["touch", 6, "Rest and lightly touch the five keys. Keep every key up."],
+    ["clear", 4, "Release all keys, then lift your hand."]
+  ]
+}

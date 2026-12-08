@@ -1,0 +1,91 @@
+{
+  "session_id": "20261125-155529-675267",
+  "split": "train",
+  "evidence": "MIDI names a key and arrival time. This manual review only identifies an anatomical finger when a single digit is traceable into that key on RGB.",
+  "selection": "First three adjacent chromatic-white contacts (C,D,E); first onset of the rapid F burst; first near-simultaneous G+F pair later in the take. Selected by MIDI key/time before loading any detector or MediaPipe outputs.",
+  "procedure": "Inspect original unannotated BGR frames around each timestamp (approximately -0.30 to +0.28 seconds) in crop; fixed gamma brightening for dark area, no skeleton, pose model, feature output, cue labels, or depth. Mark known target approximate x in margin only. Determine digit from wrist orientation, thumb contour, tracing knuckle to fingertip and whether other digits can account for target. Save manual answers before reading live_events.jsonl. Match all live downs to all MIDI downs in this session one to one per note at 150ms; compare selected labels.",
+  "manual_answers_sha256_before_comparison": "d459f97709c381cd300cadb289336e4ca901900d52583bf67890c83c5f9eaa21",
+  "manual_unique_fingers": 3,
+  "manual_unknown": 3,
+  "cases": [
+    {
+      "midi_down_index_zero_based": 0,
+      "note": "C4",
+      "midi_timestamp_s": 162633.4458819,
+      "elapsed_play_s": 11.1524,
+      "manual_rgb_candidate": "Right thumb",
+      "rationale": "In the first C contact, the short outer digit on image right is the only digit occupying the C white front; the four other fingers are individually visible on the other side of the seam.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-0.jpg",
+      "live_key_matched_within_150ms": true,
+      "confirmation_minus_midi_ms": 56.0,
+      "live_finger_candidate": "Right thumb",
+      "comparison": "Agrees with RGB"
+    },
+    {
+      "midi_down_index_zero_based": 1,
+      "note": "D4",
+      "midi_timestamp_s": 162634.0193643,
+      "elapsed_play_s": 11.7259,
+      "manual_rgb_candidate": "Right index",
+      "rationale": "The digit immediately beside the thumb remains centered on the D front throughout onset. Its pad changes position near onset, while the middle and thumb stay on opposite sides.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-1.jpg",
+      "live_key_matched_within_150ms": true,
+      "confirmation_minus_midi_ms": 96.6,
+      "live_finger_candidate": null,
+      "comparison": "No live finger candidate"
+    },
+    {
+      "midi_down_index_zero_based": 2,
+      "note": "E4",
+      "midi_timestamp_s": 162634.5906231,
+      "elapsed_play_s": 12.2971,
+      "manual_rgb_candidate": "Right middle",
+      "rationale": "The third digit is individually traceable to the E white front throughout onset and no second digit is visible in that lane.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-2.jpg",
+      "live_key_matched_within_150ms": true,
+      "confirmation_minus_midi_ms": 107.4,
+      "live_finger_candidate": null,
+      "comparison": "No live finger candidate"
+    },
+    {
+      "midi_down_index_zero_based": 20,
+      "note": "F4",
+      "midi_timestamp_s": 162660.1774812,
+      "elapsed_play_s": 37.884,
+      "manual_rgb_candidate": null,
+      "rationale": "At the first rapid F contact the hand shifts laterally. Ring and middle approach the same white-key surface as the little finger retracts, preventing unique pressing-finger identification.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-20.jpg",
+      "live_key_matched_within_150ms": false,
+      "confirmation_minus_midi_ms": null,
+      "live_finger_candidate": null,
+      "comparison": "RGB unscorable"
+    },
+    {
+      "midi_down_index_zero_based": 24,
+      "note": "G4",
+      "midi_timestamp_s": 162664.0601293,
+      "elapsed_play_s": 41.7666,
+      "manual_rgb_candidate": null,
+      "rationale": "The G+F chord starts during a hand shift. The little finger curls underneath the side of the hand, hiding its pad and contact point over G.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-24.jpg",
+      "live_key_matched_within_150ms": true,
+      "confirmation_minus_midi_ms": 81.8,
+      "live_finger_candidate": "Right little",
+      "comparison": "RGB unscorable"
+    },
+    {
+      "midi_down_index_zero_based": 25,
+      "note": "F4",
+      "midi_timestamp_s": 162664.0698344,
+      "elapsed_play_s": 41.7763,
+      "manual_rgb_candidate": null,
+      "rationale": "During the G+F chord the ring and middle are close on the narrow F rear/black-key edges. The pressing finger cannot be assigned confidently.",
+      "local_contact_sheet": "outputs/local/study_train_finger_review/zoom-25.jpg",
+      "live_key_matched_within_150ms": false,
+      "confirmation_minus_midi_ms": null,
+      "live_finger_candidate": null,
+      "comparison": "RGB unscorable"
+    }
+  ],
+  "limitation": "Six deliberately selected training contacts in one performance, no independent human finger annotations. A physically sounding key and exclusive visible occupant support a candidate finger. Overhead projection alone does not prove fingertip force; adjacent pads or curled hidden fingers are left unscored. Candidate counts do not estimate finger accuracy."
+}

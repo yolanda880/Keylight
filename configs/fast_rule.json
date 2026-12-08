@@ -1,0 +1,17 @@
+{
+  "version": "white_surface_transition_v1",
+  "min_visible_fraction": 0.14,
+  "min_regions": 2,
+  "press_floor_mm": 3.5,
+  "press_noise_sigmas": 3.0,
+  "release_floor_mm": 1.5,
+  "release_noise_sigmas": 1.25,
+  "confirmation_frames": 2,
+  "max_confirmation_gap_s": 0.15,
+  "unknown_timeout_s": 0.35,
+  "event_tolerance_s": 0.15,
+  "transition_min_patch_visibility": 0.5,
+  "transition_floor_mm": 2.0,
+  "transition_noise_sigmas": 2.5,
+  "transition_quiet_band_mm": 2.0
+}

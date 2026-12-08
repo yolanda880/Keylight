@@ -1,0 +1,7 @@
+[
+  ["rest", 8, "Rest five fingers on the outlined white keys. Leave every key up."],
+  ["middle", 12, "Keep the other fingers resting. Press and release the middle finger three times."],
+  ["hold", 8, "Press and hold the same key for three seconds, then release it."],
+  ["chord", 10, "With the others resting, press two white keys together twice."],
+  ["clear", 7, "Lift the whole hand and leave all keys up until the recording ends."]
+]

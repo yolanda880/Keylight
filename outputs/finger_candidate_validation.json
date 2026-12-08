@@ -1,0 +1,106 @@
+{
+  "session_id": "20261125-155641-504684",
+  "split": "validation",
+  "attribution_sha256": "e1adad09dd8e3f41982e562ba6b0ae129258826a1f79d1d77e391d8a02e0ac0a",
+  "annotation_sha256": "4deef39886a869a4c65ce72b4f5d9e8cc8230ecf246eb57923afe3cf0dfcde4c",
+  "scope": "Positional finger attribution, conditional on a matched camera key down. Unknown manual fingers excluded. Replayed camera observations only; MIDI joins reviewed edges for evaluation.",
+  "manual_label_and_key_match": 6,
+  "comparison": {
+    "previous": {
+      "correct": 6,
+      "wrong": 0,
+      "unknown": 0
+    },
+    "candidate": {
+      "correct": 6,
+      "wrong": 0,
+      "unknown": 0
+    }
+  },
+  "all_logged_downs": 36,
+  "candidate_given": 34,
+  "previous_given": 25,
+  "cases": [
+    {
+      "note": "G4",
+      "midi_timestamp_s": 162702.6792712,
+      "manual": "Right little",
+      "camera_down_matched": true,
+      "previous": "Right little",
+      "candidate": "Right little",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "F4",
+      "midi_timestamp_s": 162703.3258624,
+      "manual": null,
+      "camera_down_matched": true,
+      "previous": null,
+      "candidate": null,
+      "reason": "Competing fingertip near the same edge"
+    },
+    {
+      "note": "E4",
+      "midi_timestamp_s": 162704.3795726,
+      "manual": "Right middle",
+      "camera_down_matched": true,
+      "previous": "Right middle",
+      "candidate": "Right middle",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "D4",
+      "midi_timestamp_s": 162705.1115331,
+      "manual": "Right index",
+      "camera_down_matched": true,
+      "previous": "Right index",
+      "candidate": "Right index",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "C4",
+      "midi_timestamp_s": 162705.8181178,
+      "manual": "Right thumb",
+      "camera_down_matched": true,
+      "previous": "Right thumb",
+      "candidate": "Right thumb",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "G4",
+      "midi_timestamp_s": 162732.7938917,
+      "manual": null,
+      "camera_down_matched": true,
+      "previous": "Right little",
+      "candidate": "Right little",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "G4",
+      "midi_timestamp_s": 162733.4191578,
+      "manual": "Right little",
+      "camera_down_matched": true,
+      "previous": "Right little",
+      "candidate": "Right little",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "F4",
+      "midi_timestamp_s": 162740.6376256,
+      "manual": null,
+      "camera_down_matched": true,
+      "previous": null,
+      "candidate": "Right middle",
+      "reason": "Unique persistent fingertip near measured surface"
+    },
+    {
+      "note": "C4",
+      "midi_timestamp_s": 162740.6422818,
+      "manual": "Right thumb",
+      "camera_down_matched": true,
+      "previous": "Right thumb",
+      "candidate": "Right thumb",
+      "reason": "Unique persistent fingertip near measured surface"
+    }
+  ]
+}

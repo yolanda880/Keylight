@@ -1,0 +1,8 @@
+numpy==1.26.4
+scikit-learn==1.7.2
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+matplotlib==3.11.2
+openni==2.3.0
+pygrabber==0.2; sys_platform == "win32"
+websockets==17.4

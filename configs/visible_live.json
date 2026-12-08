@@ -1,0 +1,4 @@
+{
+  "mode": "context_rule",
+  "forest_model": "models/visible_study_v1/B_surface.json"
+}

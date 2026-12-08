@@ -1,0 +1,60 @@
+{
+  "frozen_at": "2026-11-25T17:25:59.581496+08:00",
+  "primary": {
+    "mode": "context_rule",
+    "config": {
+      "mode": "context_rule"
+    },
+    "config_sha256": "4aa99fbe68589420806d95c666e36796af73971c52fa1cdcb768d32d3a9f811b",
+    "source_sha256": {
+      "mlpiano/wide_candidate.py": "ca96f6b34bd741270ede871befd236b04d37f456272bee3a06641a435e586e9b",
+      "mlpiano/fast_rules.py": "3f4567e44a5993a867b597d84a969cccc5bce04d765b7e11a6dd8218d6ebe162",
+      "configs/fast_rule.json": "76dda3f283eaff68e2aa766f2d47242f771bd7c7e2f846db9248557bc368332b"
+    }
+  },
+  "secondary": [
+    "fast_rule",
+    "neighbor_forest"
+  ],
+  "expected_notes": [
+    "D2",
+    "E2",
+    "F2",
+    "G2",
+    "A2",
+    "B2",
+    "C3",
+    "D3",
+    "E3",
+    "F3",
+    "G3",
+    "A3",
+    "B3",
+    "C4",
+    "D4",
+    "E4",
+    "F4",
+    "G4",
+    "A4",
+    "B4",
+    "C5",
+    "D5",
+    "E5",
+    "F5",
+    "G5",
+    "A5",
+    "B5",
+    "C6"
+  ],
+  "validation_id": "20261125-171522-809464",
+  "rationale": "The context rule and the neighbor forest both corrected the validation neighbor false positive. The primary uses the lower validation press confirmation P95 (81 ms vs 114 ms). Validation informed development.",
+  "independent_challenge": "One new preassigned test: all 28 pitches singly then 10 adjacent/chord prompts; use actual anchored MIDI, including extra actions. Primary live dispatch and all three frozen frame-confirmation outputs scored separately at 150 ms.",
+  "adoption": "Keep the primary for preview if on a complete challenge it matches or improves both global frame press precision and recall versus the frozen fast rule and both primary live dispatch measures reach 95%. Report every remaining miss, extra, and chord outcome.",
+  "hashes": {
+    "mlpiano/wide_candidate.py": "ca96f6b34bd741270ede871befd236b04d37f456272bee3a06641a435e586e9b",
+    "mlpiano/neighbor_model.py": "7bef163ef818654d51425546d17766ac06528eb827ef545af2dde13bf703b688",
+    "configs/fast_rule.json": "76dda3f283eaff68e2aa766f2d47242f771bd7c7e2f846db9248557bc368332b",
+    "models/visible_neighbor_v1/neighbor_surface.json": "3be0615d3c7ef9093df0c31558e9e2340a49b5a4757ddd654a371862864bd6d3",
+    "mlpiano/wide_trial.py": "23a75e3c1f32dbfc62e919e764bbe4f395c98c365dc104f8ed0bdcca623221b3"
+  }
+}

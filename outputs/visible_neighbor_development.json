@@ -1,0 +1,2193 @@
+{
+  "scope": "Post-hoc development replay. The two error cases informed the candidate. A new holdout is needed.",
+  "source_sha256": "ca96f6b34bd741270ede871befd236b04d37f456272bee3a06641a435e586e9b",
+  "sessions": [
+    {
+      "session_id": "20261125-171425-084032",
+      "role": "train",
+      "scores": {
+        "fast_rule": {
+          "KEY_DOWN": {
+            "matched": 58,
+            "extra": 1,
+            "missed": 1,
+            "precision": 0.9830508474576272,
+            "recall": 0.9830508474576272,
+            "f1": 0.9830508474576272,
+            "latency_ms": {
+              "signed_median": 60.18444999062922,
+              "signed_min": 38.75169999082573,
+              "signed_max": 106.24950000783429,
+              "absolute_p95": 85.3780625082436
+            },
+            "per_key": {
+              "D2": {
+                "matched": 1,
+                "offsets_ms": [
+                  76.17215000209399
+                ],
+                "missed_timestamps_s": [
+                  167366.6519089
+                ],
+                "extra_timestamps_s": [
+                  167366.8177694
+                ]
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  75.97594999242574,
+                  74.38330000150017
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.91489999764599,
+                  53.91359998611733
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.81199998757802,
+                  68.00109997857362
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  41.7551499849651,
+                  52.72524998872541
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.70775000751019,
+                  78.97865000995807
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  62.45850000414066,
+                  45.333399990340695
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.17650001239963,
+                  80.08184999926016
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  52.31650001951493,
+                  72.85000002593733
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.183499997947365,
+                  68.34100000560284
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  106.24950000783429,
+                  79.38300000387244
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  81.60409997799434,
+                  55.84780001663603
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  67.30895000509918,
+                  70.20315001136623
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  65.63830000231974,
+                  56.169149989727885
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 3,
+                "offsets_ms": [
+                  47.117400012211874,
+                  56.44795001717284,
+                  58.385549986269325
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.79490000591613,
+                  57.57165001705289
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 3,
+                "offsets_ms": [
+                  59.25399999250658,
+                  73.46549999783747,
+                  54.03560001286678
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  60.48900002497248,
+                  73.42970001627691,
+                  51.32150001008995
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  62.318500014953315,
+                  105.70225000265054
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  47.4771500157658,
+                  46.711399976629764
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.2051999901887,
+                  60.18539998331107
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.906649980694056,
+                  53.17374999867752
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.59109998890199,
+                  57.6850000070408
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  42.83859999850392,
+                  42.44164997362532
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.251850003609434,
+                  76.14955000462942
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.82975001865998,
+                  50.16925002564676
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  70.58940001297742,
+                  63.68990000919439
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  38.75169999082573,
+                  50.888750003650784
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          },
+          "KEY_UP": {
+            "matched": 59,
+            "extra": 0,
+            "missed": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "latency_ms": {
+              "signed_median": 77.71665000473149,
+              "signed_min": 46.889199991710484,
+              "signed_max": 129.34995000250638,
+              "absolute_p95": 109.23851998522876
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  77.71665000473149,
+                  60.08749999455176
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.95360000268556,
+                  70.62129999394529
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.47724998439662,
+                  53.90979998628609
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.20455000200309,
+                  50.708599999779835
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  88.35170001839288,
+                  58.162050001556054
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  81.4912500209175,
+                  109.01764998561703
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  112.07880001165904,
+                  84.0087500109803
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  100.34314999938942,
+                  58.499549981206656
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.15025001275353,
+                  88.74619999551214
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  86.87684999313205,
+                  46.889199991710484
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.17550000897609,
+                  88.83195000817068
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.857100014342,
+                  74.06260000425391
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  71.42464999924414,
+                  129.34995000250638
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  53.06345000280999,
+                  75.96705001196824
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 3,
+                "offsets_ms": [
+                  80.19974999479018,
+                  67.57754998398013,
+                  111.22634998173453
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.75860000215471,
+                  57.71265001385473
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 3,
+                "offsets_ms": [
+                  76.83689999976195,
+                  80.9607999981381,
+                  59.344999986933544
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  60.26534998090938,
+                  88.55774998664856,
+                  65.0500999763608
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  76.28599999588914,
+                  87.3707499995362
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  96.72415000386536,
+                  96.9277500116732
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.2778499936685,
+                  68.2377000048291
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.87019998533651,
+                  105.34455001470633
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.17049999255687,
+                  57.89109997567721
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  85.10920000844635,
+                  55.3111000044737
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  85.81565000349656,
+                  92.68855000846088
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  95.96900001633912,
+                  84.05504998518154
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  107.91109999991022,
+                  83.81404998362996
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.62119998084381,
+                  79.78124998044223
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          }
+        },
+        "context_candidate": {
+          "KEY_DOWN": {
+            "matched": 59,
+            "extra": 0,
+            "missed": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "latency_ms": {
+              "signed_median": 60.183499997947365,
+              "signed_min": 38.75169999082573,
+              "signed_max": 106.24950000783429,
+              "absolute_p95": 90.44069501105689
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  101.81844999897294,
+                  76.17215000209399
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  75.97594999242574,
+                  74.38330000150017
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.91489999764599,
+                  53.91359998611733
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.81199998757802,
+                  68.00109997857362
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  41.7551499849651,
+                  52.72524998872541
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.70775000751019,
+                  78.97865000995807
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  62.45850000414066,
+                  45.333399990340695
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.17650001239963,
+                  42.80574998119846
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  52.31650001951493,
+                  72.85000002593733
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.183499997947365,
+                  68.34100000560284
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  106.24950000783429,
+                  79.38300000387244
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  81.60409997799434,
+                  55.84780001663603
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  67.30895000509918,
+                  70.20315001136623
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  65.63830000231974,
+                  56.169149989727885
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 3,
+                "offsets_ms": [
+                  47.117400012211874,
+                  56.44795001717284,
+                  58.385549986269325
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.79490000591613,
+                  57.57165001705289
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 3,
+                "offsets_ms": [
+                  59.25399999250658,
+                  73.46549999783747,
+                  54.03560001286678
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  60.48900002497248,
+                  73.42970001627691,
+                  51.32150001008995
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  62.318500014953315,
+                  105.70225000265054
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  47.4771500157658,
+                  46.711399976629764
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.2051999901887,
+                  60.18539998331107
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.906649980694056,
+                  53.17374999867752
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.59109998890199,
+                  57.6850000070408
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  42.83859999850392,
+                  42.44164997362532
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.251850003609434,
+                  76.14955000462942
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.82975001865998,
+                  50.16925002564676
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  70.58940001297742,
+                  63.68990000919439
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  38.75169999082573,
+                  50.888750003650784
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          },
+          "KEY_UP": {
+            "matched": 59,
+            "extra": 0,
+            "missed": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "latency_ms": {
+              "signed_median": 77.71665000473149,
+              "signed_min": 46.889199991710484,
+              "signed_max": 129.34995000250638,
+              "absolute_p95": 109.23851998522876
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  77.71665000473149,
+                  60.08749999455176
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.95360000268556,
+                  70.62129999394529
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.47724998439662,
+                  53.90979998628609
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  61.20455000200309,
+                  50.708599999779835
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  88.35170001839288,
+                  58.162050001556054
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  81.4912500209175,
+                  109.01764998561703
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  112.07880001165904,
+                  84.0087500109803
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  100.34314999938942,
+                  58.499549981206656
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.15025001275353,
+                  88.74619999551214
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  86.87684999313205,
+                  46.889199991710484
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.17550000897609,
+                  88.83195000817068
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.857100014342,
+                  74.06260000425391
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  71.42464999924414,
+                  129.34995000250638
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  53.06345000280999,
+                  75.96705001196824
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 3,
+                "offsets_ms": [
+                  80.19974999479018,
+                  67.57754998398013,
+                  111.22634998173453
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.75860000215471,
+                  57.71265001385473
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 3,
+                "offsets_ms": [
+                  76.83689999976195,
+                  80.9607999981381,
+                  59.344999986933544
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  60.26534998090938,
+                  88.55774998664856,
+                  65.0500999763608
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  76.28599999588914,
+                  87.3707499995362
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  96.72415000386536,
+                  96.9277500116732
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.2778499936685,
+                  68.2377000048291
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.87019998533651,
+                  105.34455001470633
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.17049999255687,
+                  57.89109997567721
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  85.10920000844635,
+                  55.3111000044737
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  85.81565000349656,
+                  92.68855000846088
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  95.96900001633912,
+                  84.05504998518154
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  107.91109999991022,
+                  83.81404998362996
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.62119998084381,
+                  79.78124998044223
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "session_id": "20261125-171522-809464",
+      "role": "validation",
+      "scores": {
+        "fast_rule": {
+          "KEY_DOWN": {
+            "matched": 57,
+            "extra": 1,
+            "missed": 0,
+            "precision": 0.9827586206896551,
+            "recall": 1.0,
+            "f1": 0.991304347826087,
+            "latency_ms": {
+              "signed_median": 64.46570000844076,
+              "signed_min": 39.01175002101809,
+              "signed_max": 92.31355000520125,
+              "absolute_p95": 82.5999499997124
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.22454999177717,
+                  41.37775002163835
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.91304999566637,
+                  59.21324997325428
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": [
+                  167437.2553156
+                ]
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.499300013063475,
+                  63.27020001481287
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  67.41605000570416,
+                  81.07670000754297
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.489849999314174,
+                  72.40845001069829
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.18454999686219,
+                  77.3775999841746
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  64.46570000844076,
+                  78.95380002446473
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  39.01175002101809,
+                  69.0992999880109
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  48.51334998966195,
+                  76.40074999653734
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.25914999190718,
+                  71.24109999858774
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.26435000868514,
+                  72.9925500054378
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  59.319899999536574,
+                  72.88575000711717
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.52504999912344,
+                  78.60404998064041
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.17660000082105,
+                  51.59550000098534
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 2,
+                "offsets_ms": [
+                  75.25089997216128,
+                  71.31214998662472
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  55.651949980529025,
+                  72.82765000127256
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 2,
+                "offsets_ms": [
+                  55.65070000011474,
+                  49.60364999715239
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  66.62204998428933,
+                  62.12864999542944,
+                  92.31355000520125
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  70.57725000777282,
+                  77.23980001173913
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.29334999527782,
+                  41.07774997828528
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.23930000606924,
+                  57.01629997929558
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  57.40864999825135,
+                  61.44605000736192
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  48.92294999444857,
+                  90.02819997840561
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  66.31545000709593,
+                  47.54364999826066
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  41.84525000164285,
+                  45.07084999931976
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.4688999899663,
+                  62.96405001194216
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.94400000618771,
+                  73.70994999655522
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  72.58640002692118,
+                  78.79384999978356
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          },
+          "KEY_UP": {
+            "matched": 57,
+            "extra": 1,
+            "missed": 0,
+            "precision": 0.9827586206896551,
+            "recall": 1.0,
+            "f1": 0.991304347826087,
+            "latency_ms": {
+              "signed_median": 72.50735000707209,
+              "signed_min": 51.31419998360798,
+              "signed_max": 122.20045001595281,
+              "absolute_p95": 109.91382999345659
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.31584998872131,
+                  84.34219998889603
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.61839997628704,
+                  64.12925000768155
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": [
+                  167437.3920525
+                ]
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.54934999579564,
+                  113.51065000053495
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.629050011513755,
+                  112.60975000914186
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  65.54899999173358,
+                  87.9354000207968
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.68950000917539,
+                  79.14819999132305
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.31380001013167,
+                  60.812350013293326
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  80.49664998543449,
+                  57.287550007458776
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  87.37555000698194,
+                  60.89934997726232
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  76.07844998710789,
+                  80.80024999799207
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  64.26020001526922,
+                  88.25754999998026
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.85925000580028,
+                  55.563800007803366
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.46825001412071,
+                  122.20045001595281
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  86.24789997702464,
+                  63.78374999621883
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.68749999557622,
+                  84.31805000873283
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.97659998969175,
+                  84.7541999828536
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 2,
+                "offsets_ms": [
+                  57.063299987930804,
+                  95.9768499888014
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  109.23984998953529,
+                  64.8980000114534,
+                  56.782550003845245
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.11689998279326,
+                  82.52679998986423
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  88.75525000621565,
+                  90.10510001098737
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  83.82184998481534,
+                  86.33625000948086
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.53759998455644,
+                  96.6574999911245
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.67425000038929,
+                  66.40695000533015
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  71.43214999814518,
+                  83.93640001304448
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.56619999255054,
+                  72.50735000707209
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  77.68750001559965,
+                  68.22889999602921
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.31419998360798,
+                  62.8654999891296
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  78.01575001212768,
+                  58.26175000402145
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          }
+        },
+        "context_candidate": {
+          "KEY_DOWN": {
+            "matched": 57,
+            "extra": 0,
+            "missed": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "latency_ms": {
+              "signed_median": 63.499300013063475,
+              "signed_min": 39.01175002101809,
+              "signed_max": 90.02819997840561,
+              "absolute_p95": 81.29668000619859
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.22454999177717,
+                  41.37775002163835
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  49.91304999566637,
+                  59.21324997325428
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.499300013063475,
+                  63.27020001481287
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  67.41605000570416,
+                  81.07670000754297
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.489849999314174,
+                  72.40845001069829
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.18454999686219,
+                  77.3775999841746
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  64.46570000844076,
+                  78.95380002446473
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  39.01175002101809,
+                  69.0992999880109
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  48.51334998966195,
+                  76.40074999653734
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.25914999190718,
+                  71.24109999858774
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.26435000868514,
+                  72.9925500054378
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  59.319899999536574,
+                  72.88575000711717
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.52504999912344,
+                  78.60404998064041
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.17660000082105,
+                  51.59550000098534
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 2,
+                "offsets_ms": [
+                  75.25089997216128,
+                  71.31214998662472
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  55.651949980529025,
+                  72.82765000127256
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 2,
+                "offsets_ms": [
+                  55.65070000011474,
+                  49.60364999715239
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  66.62204998428933,
+                  62.12864999542944,
+                  50.52595000597648
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  70.57725000777282,
+                  77.23980001173913
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  84.29334999527782,
+                  41.07774997828528
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  50.23930000606924,
+                  57.01629997929558
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  57.40864999825135,
+                  61.44605000736192
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  48.92294999444857,
+                  90.02819997840561
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  66.31545000709593,
+                  47.54364999826066
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  41.84525000164285,
+                  45.07084999931976
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.4688999899663,
+                  62.96405001194216
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.94400000618771,
+                  73.70994999655522
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  72.58640002692118,
+                  78.79384999978356
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          },
+          "KEY_UP": {
+            "matched": 57,
+            "extra": 0,
+            "missed": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "latency_ms": {
+              "signed_median": 72.50735000707209,
+              "signed_min": 51.31419998360798,
+              "signed_max": 122.20045001595281,
+              "absolute_p95": 109.91382999345659
+            },
+            "per_key": {
+              "D2": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.31584998872131,
+                  84.34219998889603
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E2": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.61839997628704,
+                  64.12925000768155
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F2": {
+                "matched": 2,
+                "offsets_ms": [
+                  54.54934999579564,
+                  113.51065000053495
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G2": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.629050011513755,
+                  112.60975000914186
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A2": {
+                "matched": 2,
+                "offsets_ms": [
+                  65.54899999173358,
+                  87.9354000207968
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B2": {
+                "matched": 2,
+                "offsets_ms": [
+                  60.68950000917539,
+                  79.14819999132305
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C3": {
+                "matched": 2,
+                "offsets_ms": [
+                  89.31380001013167,
+                  60.812350013293326
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D3": {
+                "matched": 2,
+                "offsets_ms": [
+                  80.49664998543449,
+                  57.287550007458776
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E3": {
+                "matched": 2,
+                "offsets_ms": [
+                  87.37555000698194,
+                  60.89934997726232
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F3": {
+                "matched": 2,
+                "offsets_ms": [
+                  76.07844998710789,
+                  80.80024999799207
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G3": {
+                "matched": 2,
+                "offsets_ms": [
+                  64.26020001526922,
+                  88.25754999998026
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A3": {
+                "matched": 2,
+                "offsets_ms": [
+                  56.85925000580028,
+                  55.563800007803366
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B3": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.46825001412071,
+                  122.20045001595281
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C4": {
+                "matched": 2,
+                "offsets_ms": [
+                  86.24789997702464,
+                  63.78374999621883
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D4": {
+                "matched": 2,
+                "offsets_ms": [
+                  68.68749999557622,
+                  84.31805000873283
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E4": {
+                "matched": 2,
+                "offsets_ms": [
+                  73.97659998969175,
+                  84.7541999828536
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F4": {
+                "matched": 2,
+                "offsets_ms": [
+                  57.063299987930804,
+                  95.9768499888014
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G4": {
+                "matched": 3,
+                "offsets_ms": [
+                  109.23984998953529,
+                  64.8980000114534,
+                  56.782550003845245
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A4": {
+                "matched": 2,
+                "offsets_ms": [
+                  82.11689998279326,
+                  82.52679998986423
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B4": {
+                "matched": 2,
+                "offsets_ms": [
+                  88.75525000621565,
+                  90.10510001098737
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C5": {
+                "matched": 2,
+                "offsets_ms": [
+                  83.82184998481534,
+                  86.33625000948086
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "D5": {
+                "matched": 2,
+                "offsets_ms": [
+                  63.53759998455644,
+                  96.6574999911245
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "E5": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.67425000038929,
+                  66.40695000533015
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "F5": {
+                "matched": 2,
+                "offsets_ms": [
+                  71.43214999814518,
+                  83.93640001304448
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "G5": {
+                "matched": 2,
+                "offsets_ms": [
+                  69.56619999255054,
+                  72.50735000707209
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "A5": {
+                "matched": 2,
+                "offsets_ms": [
+                  77.68750001559965,
+                  68.22889999602921
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "B5": {
+                "matched": 2,
+                "offsets_ms": [
+                  51.31419998360798,
+                  62.8654999891296
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              },
+              "C6": {
+                "matched": 2,
+                "offsets_ms": [
+                  78.01575001212768,
+                  58.26175000402145
+                ],
+                "missed_timestamps_s": [],
+                "extra_timestamps_s": []
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

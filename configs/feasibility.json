@@ -1,0 +1,11 @@
+[
+  ["rest", 30, "Rest all five fingertips on the five outlined white keys. Keep every key up."],
+  ["middle", 35, "Rest all five fingers. Press and release only the middle finger, several times."],
+  ["rotate", 40, "Keep four fingers resting. Slowly take turns playing each white key."],
+  ["coupled", 30, "Play one white key at a time. Let the other fingers move naturally."],
+  ["light_touch", 25, "Touch and brush the keys gently without sounding a note."],
+  ["hold", 25, "Press one key, hold for two seconds, let it return. Change fingers."],
+  ["chord", 35, "Play pairs together, hold briefly, then release. Repeat with different pairs."],
+  ["repeat", 25, "Repeat one white key slowly, then faster. Keep the other fingers resting."],
+  ["free", 30, "Play freely among the outlined keys. Include a quiet hands-off interval."]
+]

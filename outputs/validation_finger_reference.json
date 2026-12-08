@@ -1,0 +1,121 @@
+{
+  "session_id": "20261125-155641-504684",
+  "split": "validation",
+  "scope": "Independent small finger-attribution reference on the validation take only. Labels frozen before exposure to tracker and finger outputs. No inference about population-level accuracy.",
+  "selection": "All five first isolated contacts per pitch (no other MIDI Note On within +/-150 ms); first same-note pair meeting the existing study cutoff <=650 ms; first near-simultaneous pair with onset separation <=100 ms; first hold of at least one second (already among the first five). Chord events remain separate. No same-note pair in this take was faster than 500 ms.",
+  "method": "One reviewer traced finger anatomy from unmirrored RGB using full frames and unannotated cropped exposure sequences from about -0.27 s through +0.23 s at each MIDI Note On. A gamma-brightened crop has only a target x marker in a separate margin. MIDI supplies pitch and host-callback time. No landmark, tracker features, live events, task instructions or test data were used for adjudication. A label requires traceable anatomy plus a uniquely visible digit on the sounding key; with competing or hidden pads, return null. This is a visual contact candidate, not force measurement.",
+  "contacts": 9,
+  "distinct_non_null": 6,
+  "unscorable": 3,
+  "cases": [
+    {
+      "midi_down_index_zero_based": 0,
+      "note": "G4",
+      "midi": 67,
+      "midi_timestamp_s": 162702.6792712,
+      "manual_rgb_candidate": "Right little",
+      "rationale": "The outermost digit on the ulnar side is isolated on the G front as the hand leans toward it. The ring pad remains across the next white seam.",
+      "selection": [
+        "first isolated onset for pitch"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-0.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 1,
+      "note": "F4",
+      "midi": 65,
+      "midi_timestamp_s": 162703.3258624,
+      "manual_rgb_candidate": null,
+      "rationale": "At the F onset and during entry into the hold, two neighboring pads project near the F rear and its seam. The contacting surface is hidden beneath the hand.",
+      "selection": [
+        "first isolated onset for pitch",
+        "first held contact of at least one second"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-1.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 2,
+      "note": "E4",
+      "midi": 64,
+      "midi_timestamp_s": 162704.3795726,
+      "manual_rgb_candidate": "Right middle",
+      "rationale": "The long central digit is traceable from its knuckle down to the E front as the shorter outside fingers curl. Index is separately visible on the D side.",
+      "selection": [
+        "first isolated onset for pitch"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-2.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 3,
+      "note": "D4",
+      "midi": 62,
+      "midi_timestamp_s": 162705.1115331,
+      "manual_rgb_candidate": "Right index",
+      "rationale": "Two long fingers remain extended. The one on the thumb side occupies the D front and remains separated from the middle pad across the E/D seam.",
+      "selection": [
+        "first isolated onset for pitch"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-3.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 4,
+      "note": "C4",
+      "midi": 60,
+      "midi_timestamp_s": 162705.8181178,
+      "manual_rgb_candidate": "Right thumb",
+      "rationale": "The short radial digit at image right is the only visible occupant of C. The adjacent index stays left of its seam throughout onset.",
+      "selection": [
+        "first isolated onset for pitch"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-4.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 22,
+      "note": "G4",
+      "midi": 67,
+      "midi_timestamp_s": 162732.7938917,
+      "manual_rgb_candidate": null,
+      "rationale": "The curled outer finger is close to the edge of G while the ring pad shifts toward it; the little pad is partly hidden under the curled silhouette at onset.",
+      "selection": [
+        "first adjacent same-note pair at <=650 ms (fixed study repeat threshold)"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-22.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 23,
+      "note": "G4",
+      "midi": 67,
+      "midi_timestamp_s": 162733.4191578,
+      "manual_rgb_candidate": "Right little",
+      "rationale": "The lateral/outer finger is individually traceable on the G front in this repeat. The longer ring is visible separately to its right on the F side before and after onset.",
+      "selection": [
+        "first adjacent same-note pair at <=650 ms (fixed study repeat threshold)"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-23.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 28,
+      "note": "F4",
+      "midi": 65,
+      "midi_timestamp_s": 162740.6376256,
+      "manual_rgb_candidate": null,
+      "rationale": "During this chord the ring and middle converge near F, one pad moves onto the black/white shoulder and the contact surface under the other is hidden.",
+      "selection": [
+        "first near-simultaneous pair"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-28.jpg"
+    },
+    {
+      "midi_down_index_zero_based": 29,
+      "note": "C4",
+      "midi": 60,
+      "midi_timestamp_s": 162740.6422818,
+      "manual_rgb_candidate": "Right thumb",
+      "rationale": "During the chord the short thumb is clearly over C; the extended index is far across the D/C seam. No second digit occupies that white front.",
+      "selection": [
+        "first near-simultaneous pair"
+      ],
+      "local_contact_sheet": "outputs/local/validation_finger_review/zoom-29.jpg"
+    }
+  ]
+}

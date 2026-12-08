@@ -1,0 +1,10 @@
+{
+  "instrument": "KOMPLETE KONTROL A49",
+  "reference_device": "KOMPLETE KONTROL A49 MIDI",
+  "lowest_midi": 36,
+  "highest_midi": 84,
+  "game_octaves": 1,
+  "game_register_source": "Player compared named keys on 2026-11-26: the physical C5 previously arrived in NoteFall as C4.",
+  "reference_session": "20261125-172609-388985",
+  "reference": "49-key C-to-C keybed. Independent WinMM labels in this rig's recorded challenge cover all 28 white pitches D2 through C6; the preceding white key is C2."
+}

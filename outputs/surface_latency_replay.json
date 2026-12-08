@@ -1,0 +1,58 @@
+{
+  "evidence": "CPU timings of full-width surface extraction on archived real depth frames and recorded hand masks; includes no camera read, RGB hand inference or audio. Every surface output, including temporal differences, compared to old implementation and capture archive.",
+  "old_sha256": "2112da337b3c1ea455fe5db2a99cabf3067560c4da579b90f18349148b4f0919",
+  "new_sha256": "135d5c1f14b445a4064d717731442ea2f658e9d6fd076957e73e5e137a95f53b",
+  "sessions": [
+    {
+      "session": "20261125-171425-084032",
+      "frames": 1553,
+      "keys": 28,
+      "matching_key_frames": 43484,
+      "old_cpu_ms": {
+        "p50": 3.1671,
+        "p95": 4.027359999999999
+      },
+      "new_cpu_ms": {
+        "p50": 1.4306,
+        "p95": 1.7674599999999996
+      },
+      "archived_detector": "fast_rule",
+      "context_edges": 118,
+      "same_as_archived_edges": false
+    },
+    {
+      "session": "20261125-171522-809464",
+      "frames": 1657,
+      "keys": 28,
+      "matching_key_frames": 46396,
+      "old_cpu_ms": {
+        "p50": 3.0014,
+        "p95": 3.6408199999999993
+      },
+      "new_cpu_ms": {
+        "p50": 1.3584,
+        "p95": 1.6014599999999999
+      },
+      "archived_detector": "fast_rule",
+      "context_edges": 114,
+      "same_as_archived_edges": false
+    },
+    {
+      "session": "20261125-172609-388985",
+      "frames": 1972,
+      "keys": 28,
+      "matching_key_frames": 55216,
+      "old_cpu_ms": {
+        "p50": 3.0945,
+        "p95": 4.261419999999998
+      },
+      "new_cpu_ms": {
+        "p50": 1.4079,
+        "p95": 1.9283999999999997
+      },
+      "archived_detector": "context_rule",
+      "context_edges": 90,
+      "same_as_archived_edges": true
+    }
+  ]
+}

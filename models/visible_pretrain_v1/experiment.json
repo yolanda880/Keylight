@@ -1,0 +1,341 @@
+{
+  "format": "notefall_visible_white_rf_v1",
+  "split": {
+    "train": [
+      {
+        "session_id": "20261125-152622-221403",
+        "source_session_id": "20261125-152622-221403",
+        "environment": "lights_off_user_confirmed",
+        "acquisition": "astra_pro_hardware",
+        "study_id": null,
+        "assigned_split": null,
+        "frames": 854,
+        "fps": 18.971109483400596,
+        "reference_note_ons": {
+          "D2": 0,
+          "E2": 0,
+          "F2": 0,
+          "G2": 0,
+          "A2": 0,
+          "B2": 0,
+          "C3": 0,
+          "D3": 0,
+          "E3": 0,
+          "F3": 0,
+          "G3": 0,
+          "A3": 0,
+          "B3": 0,
+          "C4": 2,
+          "D4": 0,
+          "E4": 6,
+          "F4": 0,
+          "G4": 0,
+          "A4": 0,
+          "B4": 0,
+          "C5": 0,
+          "D5": 0,
+          "E5": 0,
+          "F5": 0,
+          "G5": 0,
+          "A5": 0,
+          "B5": 0,
+          "C6": 0
+        }
+      },
+      {
+        "session_id": "20261125-155529-675267",
+        "source_session_id": "20261125-155529-675267",
+        "environment": "not_reported",
+        "acquisition": "astra_pro_hardware",
+        "study_id": "20261125-155522-467524",
+        "assigned_split": "train",
+        "frames": 1761,
+        "fps": 27.499816116464384,
+        "reference_note_ons": {
+          "D2": 0,
+          "E2": 0,
+          "F2": 0,
+          "G2": 0,
+          "A2": 0,
+          "B2": 0,
+          "C3": 0,
+          "D3": 0,
+          "E3": 0,
+          "F3": 0,
+          "G3": 0,
+          "A3": 0,
+          "B3": 0,
+          "C4": 4,
+          "D4": 7,
+          "E4": 3,
+          "F4": 11,
+          "G4": 9,
+          "A4": 0,
+          "B4": 0,
+          "C5": 0,
+          "D5": 0,
+          "E5": 0,
+          "F5": 0,
+          "G5": 0,
+          "A5": 0,
+          "B5": 0,
+          "C6": 0
+        }
+      }
+    ],
+    "validation": [],
+    "test": []
+  },
+  "fit": {
+    "status": "fitted",
+    "up": 72398,
+    "down": 609,
+    "skipped": {
+      "edge_guard_or_no_label": 212,
+      "missing_observations": 1
+    },
+    "max_export_probability_error": 3.122502256758253e-17
+  },
+  "training_coverage": {
+    "D2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "E2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "F2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "G2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "A2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "B2": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "C3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "D3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "E3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "F3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "G3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532,
+      "partly_occluded_up_frames": 1
+    },
+    "A3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 7,
+      "up_while_other_key_down": 532
+    },
+    "B3": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 28,
+      "up_while_other_key_down": 532
+    },
+    "C4": {
+      "contacts": 6,
+      "sessions": 2,
+      "observable_up": 2512,
+      "partly_occluded_up_frames": 518,
+      "up_while_other_key_down": 454,
+      "excluded_boundary_frames": 28,
+      "observable_down": 75
+    },
+    "D4": {
+      "contacts": 7,
+      "sessions": 2,
+      "observable_up": 2494,
+      "partly_occluded_up_frames": 2071,
+      "up_while_other_key_down": 444,
+      "excluded_boundary_frames": 40,
+      "observable_down": 80,
+      "unobservable_up": 1
+    },
+    "E4": {
+      "contacts": 9,
+      "sessions": 2,
+      "observable_up": 2394,
+      "partly_occluded_up_frames": 1998,
+      "excluded_boundary_frames": 39,
+      "observable_down": 182,
+      "up_while_other_key_down": 342
+    },
+    "F4": {
+      "contacts": 11,
+      "sessions": 2,
+      "observable_up": 2473,
+      "partly_occluded_up_frames": 2088,
+      "up_while_other_key_down": 440,
+      "excluded_boundary_frames": 58,
+      "observable_down": 84
+    },
+    "G4": {
+      "contacts": 9,
+      "sessions": 2,
+      "observable_up": 2380,
+      "partly_occluded_up_frames": 1650,
+      "up_while_other_key_down": 342,
+      "excluded_boundary_frames": 47,
+      "observable_down": 188
+    },
+    "A4": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 14,
+      "up_while_other_key_down": 532
+    },
+    "B4": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 7,
+      "up_while_other_key_down": 532
+    },
+    "C5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 8,
+      "up_while_other_key_down": 532
+    },
+    "D5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 9,
+      "up_while_other_key_down": 532
+    },
+    "E5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 9,
+      "up_while_other_key_down": 532
+    },
+    "F5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 6,
+      "up_while_other_key_down": 532
+    },
+    "G5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "partly_occluded_up_frames": 3,
+      "up_while_other_key_down": 532
+    },
+    "A5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "B5": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    },
+    "C6": {
+      "contacts": 0,
+      "sessions": 2,
+      "observable_up": 2615,
+      "up_while_other_key_down": 532
+    }
+  },
+  "model_sha256": "9f31c2d32449711587426fa1b0d1a11ef228c7fef3beed5cf73eb55799e2c2af",
+  "inference_source_sha256": {
+    "forest.py": "bd2295c4545887cfe7f0116f943ad923102eba191066f3797ac672a032a4e4b3",
+    "forest_data.py": "645551c01f2f7c42db50a25c6c2f3412a3b20238ecec9acf9937865c5b503761",
+    "fast_rules.py": "3f4567e44a5993a867b597d84a969cccc5bce04d765b7e11a6dd8218d6ebe162",
+    "rules.py": "906e859b3f616d2e8d51786cc03ad81109e8c993177a8f20ffb128a926db3abc"
+  },
+  "fsm": {
+    "version": "white_surface_consensus_v1",
+    "min_visible_fraction": 0.14,
+    "min_regions": 2,
+    "press_floor_mm": 3.5,
+    "press_noise_sigmas": 3.0,
+    "release_floor_mm": 1.5,
+    "release_noise_sigmas": 1.25,
+    "confirmation_frames": 2,
+    "max_confirmation_gap_s": 0.15,
+    "unknown_timeout_s": 0.35,
+    "event_tolerance_s": 0.15
+  },
+  "fast_rule_config": {
+    "version": "white_surface_transition_v1",
+    "min_visible_fraction": 0.14,
+    "min_regions": 2,
+    "press_floor_mm": 3.5,
+    "press_noise_sigmas": 3.0,
+    "release_floor_mm": 1.5,
+    "release_noise_sigmas": 1.25,
+    "confirmation_frames": 2,
+    "max_confirmation_gap_s": 0.15,
+    "unknown_timeout_s": 0.35,
+    "event_tolerance_s": 0.15,
+    "transition_min_patch_visibility": 0.5,
+    "transition_floor_mm": 2.0,
+    "transition_noise_sigmas": 2.5,
+    "transition_quiet_band_mm": 2.0
+  },
+  "selected": null,
+  "model_features": "Only B_surface key depression, quartiles and recent change. Full-image camera masks remove hands.",
+  "reference": "Independent paired MIDI on the physically anchored channel. Training excludes +/-50 ms near edges.",
+  "event_clock": "Host timestamp of the camera frame confirming a transition; excludes dispatch and rendering.",
+  "observed_press_goal": 0.95,
+  "finger_identity_evaluated": false,
+  "selection_rule": "Highest mean press/release event F1, then fewest extras, then prefer the deployed fast rule.",
+  "test_interpretation": "Per-key observed rates with support and Wilson bounds. One recording does not establish generalization.",
+  "status": "fitted_waiting_for_full_width_validation"
+}
