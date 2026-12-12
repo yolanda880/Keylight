@@ -51,6 +51,11 @@ class GameBridge:
         self.run_dir = self.output/"runs"/self.run_id
         self._ready = threading.Event()
         self._realign = threading.Event()
+        self._projector_request = threading.Event()
+        self._projector_stop = threading.Event()
+        self._projector_test = threading.Event()
+        self.realign_started = None
+        self._calibration_timer = None
         self._thread = self._loop = self._error = None
         self._ws = self._outbox = self._log = None
         self._notes = {}
@@ -156,6 +161,66 @@ class GameBridge:
         self._status.update(keys=[], key_count=0)
         self._last_frame = self._last_watermark = None
         self._set_state("check_keyboard", reason)
+
+    def calibration(self, **data):
+        self._later(self._calibration, data)
+
+    def _calibration(self, data):
+        deadline = data.pop('deadline_s', None)
+        if deadline is not None:
+            if self._calibration_timer:
+                self._calibration_timer.cancel()
+            self._calibration_timer = self._loop.call_later(max(0,deadline-time.monotonic()),self._calibration_timeout)
+        if data.get('stage') in ('complete','partial','pitch_required','failed') and self._calibration_timer:
+            self._calibration_timer.cancel()
+            self._calibration_timer = None
+        self._status.update(data)
+        self._send(dict(self._status))
+        self._publish_snapshot()
+
+    def _calibration_timeout(self):
+        self._calibration_timer = None
+        if self._status.get('stage') in ('requested','locate','baseline','white','black','pitch','mapping'):
+            self._status.update(stage='failed', geometry=[], elapsed_ms=5000)
+            self._unavailable('标定超过五秒，请调整光照和相机后重试。')
+
+    def preview(self, jpeg, *, live=False):
+        self._later(self._preview, jpeg, live)
+
+    def _preview(self, jpeg, live):
+        # Preview frames are disposable; never queue them behind scoring events.
+        if self._outbox is not None and self._outbox.qsize() < 4:
+            self._send(dict(type='calibration_preview', jpeg=jpeg, live=live))
+
+    def projection_fills(self):
+        snapshot = self._snapshot
+        received = snapshot.get('received')
+        fills = snapshot.get('fills')
+        if (snapshot.get('connected') and snapshot.get('phase') in ('playing','paused')
+                and received is not None and time.perf_counter()-received <= .5 and isinstance(fills,list)):
+            return fills[:128]
+        return []
+
+    def realign_pending(self):
+        return self._realign.is_set()
+
+    def take_projector_test(self):
+        if self._projector_test.is_set():
+            self._projector_test.clear()
+            return True
+        return False
+
+    def take_projector(self):
+        if self._projector_request.is_set():
+            self._projector_request.clear()
+            return True
+        return False
+
+    def take_projector_stop(self):
+        if self._projector_stop.is_set():
+            self._projector_stop.clear()
+            return True
+        return False
 
     def take_realign(self):
         if self._realign.is_set():
@@ -297,7 +362,21 @@ class GameBridge:
                 self._open_ack.write_text(self._pending_open, encoding="ascii")
                 self._pending_open = None
         elif kind == "realign":
+            self.realign_started = time.monotonic()
+            self._projector_request.clear()
+            self._projector_test.clear()
             self._realign.set()
+            self._calibration(dict(stage='requested', deadline_s=self.realign_started+5, geometry=[], elapsed_ms=None,
+                                   projector_state='off', projector_error=None, projector_progress=0))
+            self._unavailable('正在重新标定，请移开双手。')
+        elif kind == "projector_calibrate":
+            self._projector_request.set()
+        elif kind == "projector_stop":
+            self._projector_request.clear()
+            self._projector_test.clear()
+            self._projector_stop.set()
+        elif kind == "projector_test":
+            self._projector_test.set()
         elif kind == "key_ack":
             seq = msg["sequence"]
             if type(seq) is not int or not 0 < seq <= self._game["events"] or type(msg["handled"]) is not bool:

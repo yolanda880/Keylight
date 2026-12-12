@@ -35,8 +35,11 @@ class Camera:
         self.description = {}
 
     def __enter__(self):
-        from openni import openni2
-        from pygrabber.dshow_graph import FilterGraph
+        try:
+            from openni import openni2
+            from pygrabber.dshow_graph import FilterGraph
+        except ImportError as error:
+            raise RuntimeError("Install the Windows camera dependencies with setup.cmd") from error
         from .vendor.astra_openni import AstraDevice
 
         self.sdk = openni2

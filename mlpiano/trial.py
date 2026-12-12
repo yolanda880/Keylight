@@ -11,7 +11,10 @@ import time
 
 import cv2
 import numpy as np
-from openni.utils import InitializationError, OpenNIError
+try:
+    from openni.utils import InitializationError, OpenNIError
+except ModuleNotFoundError:  # Offline geometry and replay do not need the camera SDK.
+    InitializationError = OpenNIError = RuntimeError
 
 from .acquisition import Camera, MidiInput, list_inputs
 from .archive import SessionWriter, audit_session

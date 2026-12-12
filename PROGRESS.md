@@ -180,3 +180,7 @@ E4 在 MIDI 稳定按住区间共 132 帧，两片最前端的区域都未获得
 - 核对了本地 `aie3001-project` 的运行源码、资源和测试。相机版默认打开 Free play，沿用原版录音库、时间线、演示曲、文件菜单和导出器。相机触键走原版实时音符通道，按下和松开携带相机时间；每个音当前使用固定力度。Rhythm game 使用独立计分状态和原有评分器。启动器在本地准备 Salamander 钢琴的 480 个采样。
 - **实机试录**。在现有机位，Astra Pro 报告 28 个可测白键。用户同意开始录制后，从实际浏览器的 Record 到 Stop recording 保存了一段 28.83 秒的演奏。录音库含 40 个 note-on；使用原版录音库的导出按钮取得 `outputs/local/game/studio-recordings/notefall-20261125-184159.mid`，读取文件核对全部 40 个音高及起始时间。浏览器原始记录在 `outputs/local/game/rec-mwvzuss2-bxoi6d-studio.json`。本段没有独立真值，无法据此计算误触率。
 - **独立浏览器测试**。脚本事件覆盖同键连按和双音，原版时间线、录音库、.mid 导出、.nfz 保存与重开、回放均通过。WAV 导出得到 44.1 kHz、双声道、两声道均有有效音频的文件。节奏游戏另跑一局四档判定回归。两种测试均使用独立浏览器状态，无 Web MIDI 请求。20 项前端测试通过。报告在 `outputs/local/studio-browser-smoke/scripted-report.json` 和 `outputs/local/game-browser-smoke/scripted-report.json`。
+
+## 2026-12-10：A49 自动标定与投影
+
+增加全键视觉几何、五秒标定截止保护、中文阶段预览、共享 MIDI 映射及独立的 Windows 投影仪结构光扫描。新增真实 A49 样本与模拟投影回归测试。详见 CALIBRATION.md。

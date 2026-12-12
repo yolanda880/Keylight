@@ -11,6 +11,7 @@ import { UNSAFE_PortalProvider, useHover } from "react-aria";
 import { Scene } from "../scene/Scene";
 import { JudgementFeedback } from "./JudgementFeedback";
 import { GameScore } from "./GameScore";
+import { CalibrationPreview } from "../calibration/CalibrationPreview";
 import { SeekBar } from "./SeekBar";
 import {
   CloseIcon,
@@ -672,6 +673,7 @@ export function Viewport() {
           />
         </div>
       </div>
+      <CalibrationPreview />
       </UNSAFE_PortalProvider>
     </div>
   );

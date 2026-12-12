@@ -167,7 +167,7 @@ def _recover_group_seams(gray, bounds):
     return recovered
 
 
-def locate_visible_keys(bgr, depth_mm, seed_profile, anchor_midi=None):
+def locate_visible_keys(bgr, depth_mm, seed_profile, anchor_midi=None, *, progress=None):
     """Return independent white surfaces and measured coverage, sorted low to high.
 
     Lane 1 is the C index physically used for the five-key anchor. Relative
@@ -212,14 +212,32 @@ def locate_visible_keys(bgr, depth_mm, seed_profile, anchor_midi=None):
     if len(lanes) < 5:
         raise ValueError("Insufficient visible white keys around the reference.")
 
+    if progress:
+        progress("white", [dict(lane=int(l), color="white", polygon=quads[l].tolist()) for l in lanes])
+
     # Split runs across an unresolved lane so non-neighboring black tops can
     # never determine the rear strip of an unrelated white key.
     rear_strips = {}
+    black_tops = []
     for ids in np.split(np.arange(len(lanes)), np.flatnonzero(np.diff(lanes) != 1)+1):
-        _, observed, _ = _observed_shapes(np.hstack([strips[i] for i in ids]), len(ids))
+        tops, observed, _ = _observed_shapes(np.hstack([strips[i] for i in ids]), len(ids))
+        for boundary, (x0, x1, y0, y1) in tops.items():
+            # 黑键跨越相邻白键的局部坐标，分别映射两侧。
+            left = lanes[ids[boundary-1]]
+            right = lanes[ids[boundary]]
+            maps = [cv2.getPerspectiveTransform(_rect(0,1,0,1), quads[l]) for l in (left, right)]
+            def point(x, y):
+                side = int(x >= boundary)
+                return _map([[x-boundary+1-side, y]], maps[side])[0]
+            poly = np.array([point(x0,y0), point(x1,y0), point(x1,y1), point(x0,y1)])
+            if np.all((poly >= 0) & (poly <= [w-1,h-1])) and cv2.contourArea(poly) > 4:
+                black_tops.append(dict(after_lane=int(left), polygon=poly.tolist()))
         for i, bounds_uv in observed.items():
             rear_strips[lanes[ids[i-1]]] = np.asarray(bounds_uv) - (i-1)
-    keys, metrics = [], []
+    if progress:
+        progress("black", [dict(lane=int(l), color="white", polygon=quads[l].tolist()) for l in lanes] +
+                 [dict(lane=r["after_lane"], color="black", polygon=r["polygon"]) for r in black_tops])
+    keys, metrics, white_surfaces = [], [], {}
     common_lo, common_hi = _visible_x(reg, w)
     common_top, common_bottom = max(0., -reg["dy_px"]), min(h-1., h-1-reg["dy_px"])
     for lane in lanes:
@@ -228,6 +246,7 @@ def locate_visible_keys(bgr, depth_mm, seed_profile, anchor_midi=None):
         rgb = _map(shape,mapping)
         rgb[:,0] = np.clip(rgb[:,0], 0, w-1)
         rgb[:,1] = np.clip(rgb[:,1], 0, h-1)
+        white_surfaces[lane] = rgb.tolist()
         regions, samples = {}, {}
         for name, patch in patches.items():
             polygon = _map(patch, mapping)
@@ -262,4 +281,7 @@ def locate_visible_keys(bgr, depth_mm, seed_profile, anchor_midi=None):
                             rgb_front=quads[lane][:2].tolist(),usable_regions=len(regions),
                             boundary_source=boundary_source))
     return keys, dict(accepted_count=len(keys), accepted_lanes=[k.lane for k in keys], seed_lane=1,
-                      omitted=omitted, keys=metrics)
+                      omitted=omitted, keys=metrics, black_tops=black_tops,
+                      white_quads=[dict(lane=int(l), polygon=quads[l].tolist(), surface=white_surfaces[l],
+                                        partial=bool(partials[l] or np.any(quads[l]<0) or np.any(quads[l]>[w-1,h-1])))
+                                   for l in lanes])
