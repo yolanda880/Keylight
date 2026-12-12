@@ -21,6 +21,9 @@ from .acquisition import Camera
 from .fixed_pitch import fixed_reference, keyboard_config
 from .game_bridge import GameBridge
 from .hands import HandTracker
+from .keyboard_geometry import geometry, complete, full_a49_reference, preview_image, render_fills, test_fills
+from .site import calibrate_layout
+from .projection import Projector
 from .live import LiveDetection
 from .measurement_trace import LowKeyTrace
 from .pitch_recovery import NaturalPitchRecovery
@@ -152,17 +155,66 @@ class PositioningView:
             self.opened = False
 
 
+class CalibrationTimeout(ValueError):
+    pass
+
+
 class GameCapture:
     """Every game stage reads through this view of the same open Astra Pro."""
     def __init__(self, camera, game, view):
         self.camera, self.game, self.view = camera, game, view
         self.next_check = 0.
+        self.deadline = None
+        self.preview_at = 0.
+        self.rotate = False
+        self.on_positioning = None
+        self.last_progress = 0.
+
+    def begin_calibration(self):
+        request = self.game.realign_started
+        started = request if isinstance(request, (int,float)) else time.monotonic()
+        self.game.realign_started = None
+        self.deadline = started + 5
+        self.rotate = False
+        self.preview_at = self.last_progress = 0.
+        return started
+
+    def calibration_step(self, stage, shapes=None):
+        if self.deadline is not None and time.monotonic() >= self.deadline:
+            raise CalibrationTimeout('标定超时，请调整相机或光照后重试。')
+        self.game.calibration(stage=stage, **({'geometry':shapes} if shapes is not None else {}))
+
+    def baseline_progress(self, count, required, hands):
+        now = time.monotonic()
+        if now-self.last_progress >= .15 or count == required:
+            self.last_progress = now
+            self.game.calibration(collected_frames=count, required_frames=required, hands_present=bool(hands))
+
+    @staticmethod
+    def rotated(frame):
+        return replace(frame, bgr=cv2.rotate(frame.bgr, cv2.ROTATE_180),
+                       depth_mm=cv2.rotate(frame.depth_mm, cv2.ROTATE_180))
+
+    def locate_profile(self, frame):
+        try:
+            profile = calibrate_layout(frame.bgr, frame.depth_mm)
+        except ValueError:
+            rotated = self.rotated(frame)
+            profile = calibrate_layout(rotated.bgr, rotated.depth_mm)
+            self.rotate = not self.rotate
+            frame = rotated
+        self.game.preview(preview_image(frame.bgr))
+        self.calibration_step('baseline', [dict(color='region', polygon=profile['corners'])])
+        return profile
 
     def read(self):
         now = time.monotonic()
         if now >= self.next_check:
             self.next_check = now + .1
             if self.view.request.is_file():
+                if self.on_positioning:
+                    self.on_positioning()
+                self.game.calibration(stage="locate", geometry=[], projector_state="off")
                 self.game.unavailable("Positioning the keyboard. Close the positioning view to resume.")
                 try:
                     while self.view.request.is_file():
@@ -171,7 +223,22 @@ class GameCapture:
                     self.view.close()
                 raise KeyboardRepositioned()
             self.view.close()  # A disconnected preview may be open when the camera reconnects.
-        return self.camera.read()
+        if self.deadline is not None:
+            if self.game.take_realign() is True:
+                raise ReturnToPreview("New calibration request")
+            remaining = self.deadline - time.monotonic()
+            if remaining <= 0:
+                raise CalibrationTimeout("标定超时，请确保整排琴键入画、无遮挡后重试。")
+            frame = self.camera.read(timeout_ms=max(1, min(3000, int(remaining*1000))))
+            if time.monotonic() >= self.deadline:
+                raise CalibrationTimeout("标定超时，请重试。")
+            frame = self.rotated(frame) if self.rotate else frame
+            if now >= self.preview_at and self.game.snapshot().get("connected") is True:
+                self.preview_at = now + .25
+                self.game.preview(preview_image(frame.bgr))
+            return frame
+        frame = self.camera.read()
+        return self.rotated(frame) if self.rotate else frame
 
 
 def name_measured_keys(keys, reference):
@@ -228,11 +295,25 @@ def game_detector(keys, baseline, rig):
 def play_camera(cam, game):
     game.unavailable("Measuring the resting keys. Lift your hands for a moment.")
     rig = keyboard_config()
+    started = time.monotonic()
+    bounded = isinstance(cam, GameCapture)
+    if bounded:
+        started = cam.begin_calibration()
+        game.calibration(stage='locate', deadline_s=cam.deadline, geometry=[], elapsed_ms=None, collected_frames=0,
+                         required_frames=24, hands_present=False, projector_state='off',
+                         projector_error=None, projector_progress=0)
     profile = initial_profile(cam)
     with ExitStack() as stack:
         tracker = stack.enter_context(HandTracker(registration=profile["registration"]))
+        if bounded:
+            game.calibration(stage='baseline')
         frames, profile, reference, keys, evidence, baseline = setup(cam, tracker, profile)
         rgb, depth = rest_images(frames, baseline)
+        if bounded:
+            game.preview(preview_image(rgb))
+            cam.calibration_step('pitch')
+            # Full 49-key geometry is stronger than an old pose-specific anchor.
+            reference = full_a49_reference(profile, evidence, rig) or reference
         save_rest_observations(rgb, depth, profile, evidence)
         if reference is None:
             reference = fixed_reference(profile, keys, evidence, rgb, rig)
@@ -244,14 +325,63 @@ def play_camera(cam, game):
         message = ""
         unavailable = []
         if reference:
+            if bounded and time.monotonic() >= cam.deadline:
+                raise CalibrationTimeout("标定超时，请重试。")
             unavailable = publish_keyboard(game, keys, reference, evidence, rig)
         else:
             recovery = stack.enter_context(NaturalPitchRecovery(keys, profile, game_octaves=rig["game_octaves"]))
             message = recovery.message
             game.unavailable(message)
+        shapes = geometry(keys, evidence, reference, rig)
+        projector = Projector()
+        stack.callback(projector.close)
+        if bounded:
+            cam.on_positioning = projector.close
+            stack.callback(setattr, cam, 'on_positioning', None)
+            cam.calibration_step("mapping", shapes)
+            elapsed = (time.monotonic()-started)*1000
+            cam.deadline = None
+            if elapsed > 5000:
+                raise CalibrationTimeout("标定超时，请重试。")
+            game.calibration(stage=('complete' if complete(shapes,rig) else 'partial') if reference else 'pitch_required',
+                             geometry=shapes, elapsed_ms=round(elapsed), pitch_source=reference.get("reference") if reference else None)
+            save(game.output/"keyboard-geometry.json", dict(image_size=[640,480], rotated=cam.rotate,
+                 elapsed_ms=round(elapsed), complete=complete(shapes,rig), keys=shapes))
         next_render = 0.
+        next_preview = 0.
+        demo_until = 0.
         trace = stack.enter_context(LowKeyTrace(game.output, game.run_id, game.source))
         while True:
+            if bounded and game.take_realign():
+                return
+            if bounded and game.take_projector_stop():
+                demo_until = 0.
+                projector.close()
+                game.calibration(projector_state='off', projector_error=None, projector_progress=0)
+            if bounded and game.take_projector():
+                if not complete(shapes, rig):
+                    game.calibration(projector_state='failed', projector_error='需要先完成49键标定。')
+                else:
+                    game.unavailable('正在标定投影仪，请勿移动相机或琴键。')
+                    game.calibration(projector_state='scanning', projector_error=None, projector_progress=0)
+                    try:
+                        mapped = projector.calibrate(cam, shapes,
+                            lambda i,n: game.calibration(projector_progress=round(100*i/n)),
+                            lambda: game.take_projector_stop() or game.realign_pending(),
+                            baseline=baseline)
+                        save(game.output/'projector-mapping.json', dict(size=projector.size, keys=mapped,
+                             camera_rotated=cam.rotate, run_id=game.run_id))
+                        game.calibration(projector_state='ready', projector_progress=100)
+                        demo_until = time.monotonic()+2
+                    except (ValueError, cv2.error, OSError, RuntimeError) as err:
+                        projector.close()
+                        game.calibration(projector_state='failed', projector_error=str(err))
+                    if game.take_realign():
+                        return
+                    extractor, detector = game_detector(keys, baseline, rig)
+                    game.set_layout(keys)
+            if bounded and game.take_projector_test() and projector.keys:
+                demo_until = time.monotonic()+3
             frame = cam.read()
             hands, _, features = observe(frame, tracker, extractor, keys)
             events = detector.update(frame.timestamp_s, hands, features)
@@ -265,10 +395,28 @@ def play_camera(cam, game):
                     keys = name_measured_keys(keys, reference)
                     extractor, detector = game_detector(keys, baseline, rig)
                     unavailable = publish_keyboard(game, keys, reference, evidence, rig)
+                    shapes = geometry(keys, evidence, reference, rig)
+                    if bounded:
+                        game.calibration(stage='complete' if complete(shapes,rig) else 'partial', geometry=shapes,
+                                         pitch_source=reference.get("reference"))
+                        save(game.output/"keyboard-geometry.json", dict(image_size=[640,480], rotated=cam.rotate,
+                             complete=complete(shapes,rig), keys=shapes))
                     message = ""
                 elif message != recovery.message:
                     message = recovery.message
                     game.unavailable(message)
+            if bounded:
+                fills = game.projection_fills()
+                display_fills = fills or (test_fills(shapes) if time.monotonic()<demo_until else [])
+                try:
+                    projector.draw(display_fills)
+                except (ValueError, cv2.error) as err:
+                    projector.close()
+                    game.calibration(projector_state='failed', projector_error=str(err))
+                if frame.timestamp_s >= next_preview:
+                    image = render_fills(frame.bgr, shapes, display_fills)
+                    game.preview(preview_image(image), live=bool(display_fills))
+                    next_preview = frame.timestamp_s + .1
             if frame.timestamp_s >= next_render:
                 footer = (f"{len(keys)} white keys   |   Depth game input   |   R realigns   |   Q closes"
                           if reference else "Pitch check   |   R realigns")
@@ -301,8 +449,27 @@ def run(inspect_browser=False, *, reuse_page=False):
                             try:
                                 play_camera(source, game)
                             except (ReturnToPreview, KeyboardRepositioned):
+                                source.deadline = None
                                 continue
-                except CAMERA_ERRORS as err:
+                            except (CalibrationTimeout, ValueError, TimeoutError) as err:
+                                source.deadline = None
+                                game.unavailable(str(err))
+                                game.calibration(stage='failed', geometry=[], projector_state='off')
+                                # 失败后保持相机开启，等用户调整后重新标定。
+                                try:
+                                    while True:
+                                        if game.take_realign():
+                                            break
+                                        frame = source.read()
+                                        game.preview(preview_image(frame.bgr))
+                                        cv2.imshow(WINDOW, frame.bgr)
+                                        if poll_key() == 'r':
+                                            break
+                                        time.sleep(.1)
+                                except KeyboardRepositioned:
+                                    pass
+                except CAMERA_ERRORS + (TimeoutError,) as err:
+                    game.calibration(stage="failed", geometry=[], projector_state="off", projector_progress=0)
                     game.unavailable(f"Astra Pro is waiting: {err}")
                     panel = np.full((382,620,3),28,np.uint8)
                     cv2.putText(panel,"Waiting for Astra Pro...",(20,165),0,.8,(240,240,240),1,cv2.LINE_AA)

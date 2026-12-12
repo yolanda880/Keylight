@@ -162,6 +162,8 @@ def initial_profile(cam):
     while True:
         frame = cam.read()
         try:
+            if callable(getattr(type(cam), "locate_profile", None)):
+                return cam.locate_profile(frame)
             return calibrate_layout(frame.bgr, frame.depth_mm)
         except ValueError as err:
             msg = str(err)
@@ -170,9 +172,10 @@ def initial_profile(cam):
         poll_key()
 
 
-def measured_keys(frames, profile, ref, base, rgb, depth):
+def measured_keys(frames, profile, ref, base, rgb, depth, *, progress=None):
     from .wide_layout import locate_visible_keys
-    keys, evidence = locate_visible_keys(rgb, depth, profile, ref["anchor_midi"] if ref else None)
+    kwargs = {"progress": progress} if progress is not None else {}
+    keys, evidence = locate_visible_keys(rgb, depth, profile, ref["anchor_midi"] if ref else None, **kwargs)
     extractor = SurfaceExtractor(keys,base)
     blank = np.zeros(depth.shape,bool)
     rows = [extractor.measure(f.depth_mm, blank) for f in frames]
@@ -222,6 +225,8 @@ def setup(cam, tracker, profile, *, midi=None, role=None):
             frames.clear()
         else:
             frames.append(frame)
+        if callable(getattr(type(cam), "baseline_progress", None)):
+            cam.baseline_progress(len(frames), BASE_FRAMES, hands)
         if frame.timestamp_s >= last_status:
             cv2.imshow(WINDOW, screen(frame, [], hands, {}, message, f"Empty frames  {len(frames)} / {BASE_FRAMES}"))
             status("baseline", split=role, message=message, frames=len(frames), detected_hands=len(hands))
@@ -234,13 +239,16 @@ def setup(cam, tracker, profile, *, midi=None, role=None):
         if len(frames) != BASE_FRAMES:
             continue
         try:
+            if callable(getattr(type(cam), "calibration_step", None)):
+                cam.calibration_step("baseline")
             base = Baseline.from_frames([f.depth_mm for f in frames])
             rgb, depth = rest_images(frames, base)
             fresh = calibrate_layout(rgb, depth)
             if not same_measured_group(profile, fresh):
                 raise ValueError("Keyboard view changed. Press R to measure the new view.")
             reference = reference_for(fresh)
-            keys, evidence = measured_keys(frames,fresh,reference,base,rgb,depth)
+            progress = cam.calibration_step if callable(getattr(type(cam), "calibration_step", None)) else None
+            keys, evidence = measured_keys(frames,fresh,reference,base,rgb,depth, progress=progress)
             tracker.set_reference(base.median_mm)
             return list(frames), fresh, reference, keys, evidence, base
         except ValueError as err:

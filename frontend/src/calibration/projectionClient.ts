@@ -2,6 +2,20 @@ import type { KeyFill } from '../notes/keyFill'
 import { MIDI_MIN } from '../keyboard/layout'
 import { resolveTrackColorHex } from '../notes/trackColor'
 
+export type CalibrationShape = {
+  lane?: number
+  midi?: number | null
+  note?: string
+  color: 'white' | 'black' | 'region'
+  polygon: [number, number][]
+  surface?: [number, number][]
+  group?: number
+  group_size?: number
+  playable?: boolean
+  partial?: boolean
+}
+export type CalibrationPreviewFrame = { jpeg: string; live: boolean }
+
 export type CalibrationStatus = {
   state: string
   error?: string
@@ -14,6 +28,16 @@ export type CalibrationStatus = {
   validation?: { rms_px: number; source: string } | null
   keys?: { key_id: number; midi_number: number | null; confidence?: number }[]
   fingers?: unknown[]
+  stage?: string
+  geometry?: CalibrationShape[]
+  elapsed_ms?: number | null
+  collected_frames?: number
+  required_frames?: number
+  hands_present?: boolean
+  pitch_source?: string | null
+  projector_state?: 'off' | 'scanning' | 'ready' | 'failed'
+  projector_error?: string | null
+  projector_progress?: number
 }
 
 export type KeyInput = { kind: 'note_on' | 'note_off'; note: number; sequence: number; key_id: number | null
@@ -24,6 +48,18 @@ class ProjectionClient {
   private listeners = new Set<() => void>()
   private lastCameraKey: {note: number; sequence: number; state: 'Down' | 'Released' | 'Tracking lost'; held: number[]} | null = null
   private keyListeners = new Set<() => void>()
+  private previewListeners = new Set<() => void>()
+  private previewFrame: CalibrationPreviewFrame | null = null
+  getPreview = () => this.previewFrame
+  subscribePreview = (listener: () => void) => {
+    this.previewListeners.add(listener)
+    return () => { this.previewListeners.delete(listener) }
+  }
+  private setPreview(frame: CalibrationPreviewFrame | null) {
+    if (this.previewFrame === frame) return
+    this.previewFrame = frame
+    this.previewListeners.forEach(listener => listener())
+  }
   onKey?: (event: KeyInput) => boolean
   readAudioOutput?: () => { workspaceMode: string; instrument: string; audioState: string; audioBaseMs?: number; audioOutputMs?: number }
   onSaved?: (id: string) => void
@@ -56,6 +92,7 @@ class ProjectionClient {
   }
   private update(status: CalibrationStatus) {
     if (status.state !== 'ready' || status.input !== this.status.input) this.setLastCameraKey(null)
+    if (['disconnected', 'connection_error'].includes(status.state) || (status.stage === 'requested' && this.status.stage !== 'requested')) this.setPreview(null)
     this.status = status
     this.listeners.forEach(listener => listener())
   }
@@ -123,6 +160,8 @@ class ProjectionClient {
           }
         } else if (message.type === 'saved') this.onSaved?.(message.id)
         else if (message.type === 'calibration_status') this.update(message)
+        else if (message.type === 'calibration_preview' && typeof message.jpeg === 'string' && message.jpeg.length < 600000)
+          this.setPreview({ jpeg: message.jpeg, live: message.live === true })
       } catch { /* Ignore malformed status, never infer a key press from it. */ }
     }
     socket.onclose = event => {
@@ -154,6 +193,9 @@ class ProjectionClient {
   realign() {
     if (this.socket?.readyState === WebSocket.OPEN) this.socket.send(JSON.stringify({ type: 'realign' }))
   }
+  calibrateProjector() { this.send({ type: 'projector_calibrate' }) }
+  stopProjector() { this.send({ type: 'projector_stop' }) }
+  testProjector() { this.send({ type: 'projector_test' }) }
   sendFills(fills: readonly KeyFill[], trackColors: Record<string, string>, fallback: string, phase?: string, timeline?: number, song?: string) {
     if (this.socket?.readyState !== WebSocket.OPEN || this.socket.bufferedAmount > 8192) return
     const now = performance.now()
